@@ -78,15 +78,15 @@ Project_User: BinaryAssociation = BinaryAssociation(
 Comment_User: BinaryAssociation = BinaryAssociation(
     name="Comment_User",
     ends={
-        Property(name="comment", type=Comment, multiplicity=Multiplicity(1, 1)),
-        Property(name="user", type=User, multiplicity=Multiplicity(0, 9999))
+        Property(name="comment", type=Comment, multiplicity=Multiplicity(0, 9999)),
+        Property(name="user", type=User, multiplicity=Multiplicity(1, 1))
     }
 )
 Comment_Project: BinaryAssociation = BinaryAssociation(
     name="Comment_Project",
     ends={
-        Property(name="comment", type=Comment, multiplicity=Multiplicity(1, 1)),
-        Property(name="project", type=Project, multiplicity=Multiplicity(0, 9999))
+        Property(name="comment", type=Comment, multiplicity=Multiplicity(0, 9999)),
+        Property(name="project", type=Project, multiplicity=Multiplicity(1, 1))
     }
 )
 
