@@ -1,12 +1,12 @@
 {
   "project": {
-    "id": "e128d114-226f-432c-8011-a4f9d86f5b09",
+    "id": "project_1796218473623_l0ktynzum",
     "type": "Project",
     "schemaVersion": 6,
     "name": "swp26_27-GruppeB",
     "description": "",
     "owner": "Pascal Rosemeier",
-    "createdAt": "2026-11-29T20:19:52.357Z",
+    "createdAt": "2026-12-02T13:34:33.623Z",
     "currentDiagramType": "ClassDiagram",
     "currentDiagramIndices": {
       "ClassDiagram": 0,
@@ -15,14 +15,832 @@
       "AgentDiagram": 0,
       "ComponentDiagram": 0,
       "DeploymentDiagram": 0,
+      "NNDiagram": 0,
       "UserDiagram": 0,
       "GUINoCodeDiagram": 0,
-      "KnowledgeGraphDiagram": 0,
       "QuantumCircuitDiagram": 0,
-      "NNDiagram": 0,
-      "BPMN": 0
+      "BPMN": 0,
+      "KnowledgeGraphDiagram": 0
     },
-    "diagrams": {},
+    "diagrams": {
+      "ClassDiagram": [
+        {
+          "id": "d49f865a-e94c-4c42-a461-8dc02df51587",
+          "title": "Class Diagram",
+          "model": {
+            "version": "3.0.0",
+            "type": "ClassDiagram",
+            "size": {
+              "width": 1280,
+              "height": 940
+            },
+            "interactive": {
+              "elements": {},
+              "relationships": {}
+            },
+            "elements": {
+              "f2bb0980-ba95-41ff-8406-169f0e733b8e": {
+                "id": "f2bb0980-ba95-41ff-8406-169f0e733b8e",
+                "name": "User",
+                "type": "Class",
+                "owner": null,
+                "bounds": {
+                  "x": -210,
+                  "y": -180,
+                  "width": 160,
+                  "height": 190
+                },
+                "attributes": [
+                  "a084669c-e146-44dd-8c63-fa377e9a0a8e",
+                  "25854d62-d087-4ced-a1b2-2d41d05c8743",
+                  "cdf2e66f-7ab0-4fc9-945d-b3e2974a87c3",
+                  "e8fd3c8f-77c5-4a5b-b434-ef0ad4f8b88a",
+                  "8bf62ad9-2c5e-44f6-bc9b-6b7a078d6966"
+                ],
+                "methods": []
+              },
+              "a084669c-e146-44dd-8c63-fa377e9a0a8e": {
+                "id": "a084669c-e146-44dd-8c63-fa377e9a0a8e",
+                "name": "username",
+                "type": "ClassAttribute",
+                "owner": "f2bb0980-ba95-41ff-8406-169f0e733b8e",
+                "bounds": {
+                  "x": -209.5,
+                  "y": -139.5,
+                  "width": 159,
+                  "height": 30
+                },
+                "code": "",
+                "visibility": "public",
+                "attributeType": "str",
+                "implementationType": "none",
+                "stateMachineId": "",
+                "quantumCircuitId": "",
+                "neuralNetworkId": "",
+                "isOptional": true,
+                "isDerived": false,
+                "isId": false,
+                "isExternalId": false
+              },
+              "25854d62-d087-4ced-a1b2-2d41d05c8743": {
+                "id": "25854d62-d087-4ced-a1b2-2d41d05c8743",
+                "name": "email",
+                "type": "ClassAttribute",
+                "owner": "f2bb0980-ba95-41ff-8406-169f0e733b8e",
+                "bounds": {
+                  "x": -209.5,
+                  "y": -109.5,
+                  "width": 159,
+                  "height": 30
+                },
+                "code": "",
+                "visibility": "public",
+                "attributeType": "str",
+                "implementationType": "none",
+                "stateMachineId": "",
+                "quantumCircuitId": "",
+                "neuralNetworkId": "",
+                "isOptional": false,
+                "isDerived": false,
+                "isId": false,
+                "isExternalId": false
+              },
+              "cdf2e66f-7ab0-4fc9-945d-b3e2974a87c3": {
+                "id": "cdf2e66f-7ab0-4fc9-945d-b3e2974a87c3",
+                "name": "firstName",
+                "type": "ClassAttribute",
+                "owner": "f2bb0980-ba95-41ff-8406-169f0e733b8e",
+                "bounds": {
+                  "x": -209.5,
+                  "y": -79.5,
+                  "width": 159,
+                  "height": 30
+                },
+                "code": "",
+                "visibility": "public",
+                "attributeType": "str",
+                "implementationType": "none",
+                "stateMachineId": "",
+                "quantumCircuitId": "",
+                "neuralNetworkId": "",
+                "isOptional": true,
+                "isDerived": false,
+                "isId": false,
+                "isExternalId": false
+              },
+              "e8fd3c8f-77c5-4a5b-b434-ef0ad4f8b88a": {
+                "id": "e8fd3c8f-77c5-4a5b-b434-ef0ad4f8b88a",
+                "name": "lastName",
+                "type": "ClassAttribute",
+                "owner": "f2bb0980-ba95-41ff-8406-169f0e733b8e",
+                "bounds": {
+                  "x": -209.5,
+                  "y": -49.5,
+                  "width": 159,
+                  "height": 30
+                },
+                "code": "",
+                "visibility": "public",
+                "attributeType": "str",
+                "implementationType": "none",
+                "stateMachineId": "",
+                "quantumCircuitId": "",
+                "neuralNetworkId": "",
+                "isOptional": true,
+                "isDerived": false,
+                "isId": false,
+                "isExternalId": false
+              },
+              "8bf62ad9-2c5e-44f6-bc9b-6b7a078d6966": {
+                "id": "8bf62ad9-2c5e-44f6-bc9b-6b7a078d6966",
+                "name": "studentid",
+                "type": "ClassAttribute",
+                "owner": "f2bb0980-ba95-41ff-8406-169f0e733b8e",
+                "bounds": {
+                  "x": -209.5,
+                  "y": -19.5,
+                  "width": 159,
+                  "height": 30
+                },
+                "code": "",
+                "visibility": "public",
+                "attributeType": "int",
+                "implementationType": "none",
+                "stateMachineId": "",
+                "quantumCircuitId": "",
+                "neuralNetworkId": "",
+                "isOptional": true,
+                "isDerived": false,
+                "isId": false,
+                "isExternalId": false
+              },
+              "f24211a7-b4ba-4e6a-a3f5-a8ff424a09cb": {
+                "id": "f24211a7-b4ba-4e6a-a3f5-a8ff424a09cb",
+                "name": "Project",
+                "type": "Class",
+                "owner": null,
+                "bounds": {
+                  "x": 170,
+                  "y": -180,
+                  "width": 160,
+                  "height": 130
+                },
+                "attributes": [
+                  "a38de14e-60ab-4d56-9d3e-485223b7ce9e",
+                  "8a377fb8-8080-4666-ba5f-bf9853a16ab5",
+                  "d0927d44-3691-4462-b527-9c84aa97c3e1"
+                ],
+                "methods": []
+              },
+              "a38de14e-60ab-4d56-9d3e-485223b7ce9e": {
+                "id": "a38de14e-60ab-4d56-9d3e-485223b7ce9e",
+                "name": "name",
+                "type": "ClassAttribute",
+                "owner": "f24211a7-b4ba-4e6a-a3f5-a8ff424a09cb",
+                "bounds": {
+                  "x": 170.5,
+                  "y": -139.5,
+                  "width": 159,
+                  "height": 30
+                },
+                "code": "",
+                "visibility": "public",
+                "attributeType": "str",
+                "implementationType": "none",
+                "stateMachineId": "",
+                "quantumCircuitId": "",
+                "neuralNetworkId": "",
+                "isOptional": false,
+                "isDerived": false,
+                "isId": false,
+                "isExternalId": false
+              },
+              "8a377fb8-8080-4666-ba5f-bf9853a16ab5": {
+                "id": "8a377fb8-8080-4666-ba5f-bf9853a16ab5",
+                "name": "description",
+                "type": "ClassAttribute",
+                "owner": "f24211a7-b4ba-4e6a-a3f5-a8ff424a09cb",
+                "bounds": {
+                  "x": 170.5,
+                  "y": -109.5,
+                  "width": 159,
+                  "height": 30
+                },
+                "code": "",
+                "visibility": "public",
+                "attributeType": "str",
+                "implementationType": "none",
+                "stateMachineId": "",
+                "quantumCircuitId": "",
+                "neuralNetworkId": "",
+                "isOptional": true,
+                "isDerived": false,
+                "isId": false,
+                "isExternalId": false
+              },
+              "d0927d44-3691-4462-b527-9c84aa97c3e1": {
+                "id": "d0927d44-3691-4462-b527-9c84aa97c3e1",
+                "name": "status",
+                "type": "ClassAttribute",
+                "owner": "f24211a7-b4ba-4e6a-a3f5-a8ff424a09cb",
+                "bounds": {
+                  "x": 170.5,
+                  "y": -79.5,
+                  "width": 159,
+                  "height": 30
+                },
+                "code": "",
+                "visibility": "public",
+                "attributeType": "str",
+                "implementationType": "none",
+                "stateMachineId": "",
+                "quantumCircuitId": "",
+                "neuralNetworkId": "",
+                "isOptional": false,
+                "isDerived": false,
+                "isId": false,
+                "isExternalId": false
+              },
+              "d7cc47fd-6ac4-49ea-aba5-e7e8b103cd3e": {
+                "id": "d7cc47fd-6ac4-49ea-aba5-e7e8b103cd3e",
+                "name": "Comment",
+                "type": "Class",
+                "owner": null,
+                "bounds": {
+                  "x": -180,
+                  "y": -450,
+                  "width": 160,
+                  "height": 100
+                },
+                "attributes": [
+                  "268c6a3c-a3d0-4c9a-b906-07f4c8f19f01",
+                  "4c68201a-0714-42ee-b568-811cad1df966"
+                ],
+                "methods": []
+              },
+              "268c6a3c-a3d0-4c9a-b906-07f4c8f19f01": {
+                "id": "268c6a3c-a3d0-4c9a-b906-07f4c8f19f01",
+                "name": "content",
+                "type": "ClassAttribute",
+                "owner": "d7cc47fd-6ac4-49ea-aba5-e7e8b103cd3e",
+                "bounds": {
+                  "x": -179.5,
+                  "y": -409.5,
+                  "width": 159,
+                  "height": 30
+                },
+                "code": "",
+                "visibility": "public",
+                "attributeType": "str",
+                "implementationType": "none",
+                "stateMachineId": "",
+                "quantumCircuitId": "",
+                "neuralNetworkId": "",
+                "isOptional": false,
+                "isDerived": false,
+                "isId": false,
+                "isExternalId": false
+              },
+              "4c68201a-0714-42ee-b568-811cad1df966": {
+                "id": "4c68201a-0714-42ee-b568-811cad1df966",
+                "name": "ispublic",
+                "type": "ClassAttribute",
+                "owner": "d7cc47fd-6ac4-49ea-aba5-e7e8b103cd3e",
+                "bounds": {
+                  "x": -179.5,
+                  "y": -379.5,
+                  "width": 159,
+                  "height": 30
+                },
+                "code": "",
+                "visibility": "public",
+                "attributeType": "bool",
+                "implementationType": "none",
+                "stateMachineId": "",
+                "quantumCircuitId": "",
+                "neuralNetworkId": "",
+                "isOptional": false,
+                "isDerived": false,
+                "isId": false,
+                "isExternalId": false
+              },
+              "f53c61cc-ac73-4600-a539-50c1269ee0eb": {
+                "id": "f53c61cc-ac73-4600-a539-50c1269ee0eb",
+                "name": "ProjectStatus",
+                "type": "Enumeration",
+                "owner": null,
+                "bounds": {
+                  "x": 460,
+                  "y": -220,
+                  "width": 160,
+                  "height": 170
+                },
+                "attributes": [
+                  "e163d86d-3581-49c6-a80a-694921d27f99",
+                  "b0e9d654-a0b3-4ca8-a6fb-1f56b96f5920",
+                  "dbe3f20a-626d-41f9-b052-6c02805c60e8",
+                  "110108a2-7264-419c-96b1-8dfa07d77840"
+                ],
+                "methods": []
+              },
+              "e163d86d-3581-49c6-a80a-694921d27f99": {
+                "id": "e163d86d-3581-49c6-a80a-694921d27f99",
+                "name": "proposed",
+                "type": "ClassAttribute",
+                "owner": "f53c61cc-ac73-4600-a539-50c1269ee0eb",
+                "bounds": {
+                  "x": 460.5,
+                  "y": -169.5,
+                  "width": 159,
+                  "height": 30
+                },
+                "code": "",
+                "visibility": "public",
+                "attributeType": "str",
+                "implementationType": "none",
+                "stateMachineId": "",
+                "quantumCircuitId": "",
+                "neuralNetworkId": "",
+                "isOptional": false,
+                "isDerived": false,
+                "isId": false,
+                "isExternalId": false
+              },
+              "b0e9d654-a0b3-4ca8-a6fb-1f56b96f5920": {
+                "id": "b0e9d654-a0b3-4ca8-a6fb-1f56b96f5920",
+                "name": "registered",
+                "type": "ClassAttribute",
+                "owner": "f53c61cc-ac73-4600-a539-50c1269ee0eb",
+                "bounds": {
+                  "x": 460.5,
+                  "y": -139.5,
+                  "width": 159,
+                  "height": 30
+                },
+                "code": "",
+                "visibility": "public",
+                "attributeType": "str",
+                "implementationType": "none",
+                "stateMachineId": "",
+                "quantumCircuitId": "",
+                "neuralNetworkId": "",
+                "isOptional": false,
+                "isDerived": false,
+                "isId": false,
+                "isExternalId": false
+              },
+              "dbe3f20a-626d-41f9-b052-6c02805c60e8": {
+                "id": "dbe3f20a-626d-41f9-b052-6c02805c60e8",
+                "name": "evaluated",
+                "type": "ClassAttribute",
+                "owner": "f53c61cc-ac73-4600-a539-50c1269ee0eb",
+                "bounds": {
+                  "x": 460.5,
+                  "y": -109.5,
+                  "width": 159,
+                  "height": 30
+                },
+                "code": "",
+                "visibility": "public",
+                "attributeType": "str",
+                "implementationType": "none",
+                "stateMachineId": "",
+                "quantumCircuitId": "",
+                "neuralNetworkId": "",
+                "isOptional": false,
+                "isDerived": false,
+                "isId": false,
+                "isExternalId": false
+              },
+              "110108a2-7264-419c-96b1-8dfa07d77840": {
+                "id": "110108a2-7264-419c-96b1-8dfa07d77840",
+                "name": "completed",
+                "type": "ClassAttribute",
+                "owner": "f53c61cc-ac73-4600-a539-50c1269ee0eb",
+                "bounds": {
+                  "x": 460.5,
+                  "y": -79.5,
+                  "width": 159,
+                  "height": 30
+                },
+                "code": "",
+                "visibility": "public",
+                "attributeType": "str",
+                "implementationType": "none",
+                "stateMachineId": "",
+                "quantumCircuitId": "",
+                "neuralNetworkId": "",
+                "isOptional": false,
+                "isDerived": false,
+                "isId": false,
+                "isExternalId": false
+              },
+              "c8b7c6e7-9042-4514-8fef-9ef8b3b6957f": {
+                "id": "c8b7c6e7-9042-4514-8fef-9ef8b3b6957f",
+                "name": "ProjectType",
+                "type": "Enumeration",
+                "owner": null,
+                "bounds": {
+                  "x": 260,
+                  "y": 100,
+                  "width": 210,
+                  "height": 230
+                },
+                "attributes": [
+                  "1ebc09bb-67b8-4796-980d-8b97ac452bc6",
+                  "9ac3c569-9206-4054-9060-1ae8df6ea03a",
+                  "8a7ec108-8c18-4278-a796-da80cfee2e72",
+                  "82763298-18ca-4211-b69f-b60be720f85b",
+                  "e5ba1809-849a-45b6-a6a4-5fcc45d51d9b",
+                  "fe66ef76-d5fe-489f-8f71-2cb27bb975fa"
+                ],
+                "methods": []
+              },
+              "1ebc09bb-67b8-4796-980d-8b97ac452bc6": {
+                "id": "1ebc09bb-67b8-4796-980d-8b97ac452bc6",
+                "name": "BachelorsThesis",
+                "type": "ClassAttribute",
+                "owner": "c8b7c6e7-9042-4514-8fef-9ef8b3b6957f",
+                "bounds": {
+                  "x": 260.5,
+                  "y": 150.5,
+                  "width": 209,
+                  "height": 30
+                },
+                "code": "",
+                "visibility": "public",
+                "attributeType": "str",
+                "implementationType": "none",
+                "stateMachineId": "",
+                "quantumCircuitId": "",
+                "neuralNetworkId": "",
+                "isOptional": false,
+                "isDerived": false,
+                "isId": false,
+                "isExternalId": false
+              },
+              "9ac3c569-9206-4054-9060-1ae8df6ea03a": {
+                "id": "9ac3c569-9206-4054-9060-1ae8df6ea03a",
+                "name": "MastersThesis",
+                "type": "ClassAttribute",
+                "owner": "c8b7c6e7-9042-4514-8fef-9ef8b3b6957f",
+                "bounds": {
+                  "x": 260.5,
+                  "y": 180.5,
+                  "width": 209,
+                  "height": 30
+                },
+                "code": "",
+                "visibility": "public",
+                "attributeType": "str",
+                "implementationType": "none",
+                "stateMachineId": "",
+                "quantumCircuitId": "",
+                "neuralNetworkId": "",
+                "isOptional": false,
+                "isDerived": false,
+                "isId": false,
+                "isExternalId": false
+              },
+              "8a7ec108-8c18-4278-a796-da80cfee2e72": {
+                "id": "8a7ec108-8c18-4278-a796-da80cfee2e72",
+                "name": "AdvancedInternship",
+                "type": "ClassAttribute",
+                "owner": "c8b7c6e7-9042-4514-8fef-9ef8b3b6957f",
+                "bounds": {
+                  "x": 260.5,
+                  "y": 210.5,
+                  "width": 209,
+                  "height": 30
+                },
+                "code": "",
+                "visibility": "public",
+                "attributeType": "str",
+                "implementationType": "none",
+                "stateMachineId": "",
+                "quantumCircuitId": "",
+                "neuralNetworkId": "",
+                "isOptional": false,
+                "isDerived": false,
+                "isId": false,
+                "isExternalId": false
+              },
+              "82763298-18ca-4211-b69f-b60be720f85b": {
+                "id": "82763298-18ca-4211-b69f-b60be720f85b",
+                "name": "ProjectWork",
+                "type": "ClassAttribute",
+                "owner": "c8b7c6e7-9042-4514-8fef-9ef8b3b6957f",
+                "bounds": {
+                  "x": 260.5,
+                  "y": 240.5,
+                  "width": 209,
+                  "height": 30
+                },
+                "code": "",
+                "visibility": "public",
+                "attributeType": "str",
+                "implementationType": "none",
+                "stateMachineId": "",
+                "quantumCircuitId": "",
+                "neuralNetworkId": "",
+                "isOptional": false,
+                "isDerived": false,
+                "isId": false,
+                "isExternalId": false
+              },
+              "e5ba1809-849a-45b6-a6a4-5fcc45d51d9b": {
+                "id": "e5ba1809-849a-45b6-a6a4-5fcc45d51d9b",
+                "name": "SeminarPaper",
+                "type": "ClassAttribute",
+                "owner": "c8b7c6e7-9042-4514-8fef-9ef8b3b6957f",
+                "bounds": {
+                  "x": 260.5,
+                  "y": 270.5,
+                  "width": 209,
+                  "height": 30
+                },
+                "code": "",
+                "visibility": "public",
+                "attributeType": "str",
+                "implementationType": "none",
+                "stateMachineId": "",
+                "quantumCircuitId": "",
+                "neuralNetworkId": "",
+                "isOptional": false,
+                "isDerived": false,
+                "isId": false,
+                "isExternalId": false
+              },
+              "fe66ef76-d5fe-489f-8f71-2cb27bb975fa": {
+                "id": "fe66ef76-d5fe-489f-8f71-2cb27bb975fa",
+                "name": "IndependentScientificWork",
+                "type": "ClassAttribute",
+                "owner": "c8b7c6e7-9042-4514-8fef-9ef8b3b6957f",
+                "bounds": {
+                  "x": 260.5,
+                  "y": 300.5,
+                  "width": 209,
+                  "height": 30
+                },
+                "code": "",
+                "visibility": "public",
+                "attributeType": "str",
+                "implementationType": "none",
+                "stateMachineId": "",
+                "quantumCircuitId": "",
+                "neuralNetworkId": "",
+                "isOptional": false,
+                "isDerived": false,
+                "isId": false,
+                "isExternalId": false
+              }
+            },
+            "relationships": {
+              "d3aff414-50ae-47c4-8ba0-f48a9b1b6f95": {
+                "id": "d3aff414-50ae-47c4-8ba0-f48a9b1b6f95",
+                "name": "",
+                "type": "ClassBidirectional",
+                "owner": null,
+                "bounds": {
+                  "x": -50,
+                  "y": -125,
+                  "width": 220,
+                  "height": 49
+                },
+                "path": [
+                  {
+                    "x": 0,
+                    "y": 10
+                  },
+                  {
+                    "x": 220,
+                    "y": 10
+                  }
+                ],
+                "source": {
+                  "direction": "Downright",
+                  "element": "f2bb0980-ba95-41ff-8406-169f0e733b8e",
+                  "multiplicity": "*",
+                  "role": "developer",
+                  "navigable": true
+                },
+                "target": {
+                  "direction": "Downleft",
+                  "element": "f24211a7-b4ba-4e6a-a3f5-a8ff424a09cb",
+                  "multiplicity": "*",
+                  "role": "",
+                  "navigable": true
+                },
+                "isManuallyLayouted": false
+              },
+              "de68535f-4b8d-40a8-a0f8-43cb3c802584": {
+                "id": "de68535f-4b8d-40a8-a0f8-43cb3c802584",
+                "name": "",
+                "type": "ClassBidirectional",
+                "owner": null,
+                "bounds": {
+                  "x": -50,
+                  "y": -50,
+                  "width": 271.2265625,
+                  "height": 51.5
+                },
+                "path": [
+                  {
+                    "x": 260,
+                    "y": 0
+                  },
+                  {
+                    "x": 260,
+                    "y": 40
+                  },
+                  {
+                    "x": 110,
+                    "y": 40
+                  },
+                  {
+                    "x": 110,
+                    "y": 12.5
+                  },
+                  {
+                    "x": 0,
+                    "y": 12.5
+                  }
+                ],
+                "source": {
+                  "direction": "Bottomleft",
+                  "element": "f24211a7-b4ba-4e6a-a3f5-a8ff424a09cb",
+                  "multiplicity": "*",
+                  "role": "",
+                  "navigable": true
+                },
+                "target": {
+                  "direction": "Downright",
+                  "element": "f2bb0980-ba95-41ff-8406-169f0e733b8e",
+                  "multiplicity": "1..*",
+                  "role": "manager",
+                  "navigable": true
+                },
+                "isManuallyLayouted": false
+              },
+              "35242b21-2849-4a2d-b1cb-08c24a1381c2": {
+                "id": "35242b21-2849-4a2d-b1cb-08c24a1381c2",
+                "name": "",
+                "type": "ClassBidirectional",
+                "owner": null,
+                "bounds": {
+                  "x": -120,
+                  "y": -350,
+                  "width": 18.8984375,
+                  "height": 180
+                },
+                "path": [
+                  {
+                    "x": 5,
+                    "y": 0
+                  },
+                  {
+                    "x": 5,
+                    "y": 170
+                  }
+                ],
+                "source": {
+                  "direction": "Down",
+                  "element": "d7cc47fd-6ac4-49ea-aba5-e7e8b103cd3e",
+                  "multiplicity": "1",
+                  "role": "",
+                  "navigable": true
+                },
+                "target": {
+                  "direction": "Up",
+                  "element": "f2bb0980-ba95-41ff-8406-169f0e733b8e",
+                  "multiplicity": "*",
+                  "role": "",
+                  "navigable": true
+                },
+                "isManuallyLayouted": false
+              },
+              "23a4fd52-52d0-4759-a4e4-8e4e2878d543": {
+                "id": "23a4fd52-52d0-4759-a4e4-8e4e2878d543",
+                "name": "",
+                "type": "ClassBidirectional",
+                "owner": null,
+                "bounds": {
+                  "x": -20,
+                  "y": -385,
+                  "width": 241.2265625,
+                  "height": 215
+                },
+                "path": [
+                  {
+                    "x": 0,
+                    "y": 10
+                  },
+                  {
+                    "x": 230,
+                    "y": 10
+                  },
+                  {
+                    "x": 230,
+                    "y": 205
+                  }
+                ],
+                "source": {
+                  "direction": "Downright",
+                  "element": "d7cc47fd-6ac4-49ea-aba5-e7e8b103cd3e",
+                  "multiplicity": "1",
+                  "role": "",
+                  "navigable": true
+                },
+                "target": {
+                  "direction": "Topleft",
+                  "element": "f24211a7-b4ba-4e6a-a3f5-a8ff424a09cb",
+                  "multiplicity": "*",
+                  "role": "",
+                  "navigable": true
+                },
+                "isManuallyLayouted": false
+              },
+              "55463e4f-2160-454f-9af6-962e64b607a3": {
+                "id": "55463e4f-2160-454f-9af6-962e64b607a3",
+                "name": "",
+                "type": "ClassBidirectional",
+                "owner": null,
+                "bounds": {
+                  "x": 330,
+                  "y": -125,
+                  "width": 130,
+                  "height": 49
+                },
+                "path": [
+                  {
+                    "x": 0,
+                    "y": 10
+                  },
+                  {
+                    "x": 130,
+                    "y": 10
+                  }
+                ],
+                "source": {
+                  "direction": "Right",
+                  "element": "f24211a7-b4ba-4e6a-a3f5-a8ff424a09cb",
+                  "multiplicity": "*",
+                  "role": "",
+                  "navigable": false
+                },
+                "target": {
+                  "direction": "Left",
+                  "element": "f53c61cc-ac73-4600-a539-50c1269ee0eb",
+                  "multiplicity": "1",
+                  "role": "",
+                  "navigable": true
+                },
+                "isManuallyLayouted": false
+              },
+              "10d133bf-7ed0-4cc2-8b39-ee1f4bcb8504": {
+                "id": "10d133bf-7ed0-4cc2-8b39-ee1f4bcb8504",
+                "name": "",
+                "type": "ClassBidirectional",
+                "owner": null,
+                "bounds": {
+                  "x": 290,
+                  "y": -50,
+                  "width": 18.8984375,
+                  "height": 150
+                },
+                "path": [
+                  {
+                    "x": 5,
+                    "y": 0
+                  },
+                  {
+                    "x": 5,
+                    "y": 150
+                  }
+                ],
+                "source": {
+                  "direction": "Bottomright",
+                  "element": "f24211a7-b4ba-4e6a-a3f5-a8ff424a09cb",
+                  "multiplicity": "*",
+                  "role": "",
+                  "navigable": false
+                },
+                "target": {
+                  "direction": "Topleft",
+                  "element": "c8b7c6e7-9042-4514-8fef-9ef8b3b6957f",
+                  "multiplicity": "1",
+                  "role": "",
+                  "navigable": true
+                },
+                "isManuallyLayouted": false
+              }
+            },
+            "assessments": {}
+          },
+          "lastUpdate": "2026-12-02T13:53:58.763Z"
+        }
+      ]
+    },
     "settings": {
       "defaultDiagramType": "ClassDiagram",
       "autoSave": true,
@@ -42,9 +860,135 @@
         "KnowledgeGraphDiagram": true
       },
       "preferredInterface": "model"
+    },
+    "attribution": {
+      "10d133bf-7ed0-4cc2-8b39-ee1f4bcb8504": {
+        "addedBy": "anton-256",
+        "addedAt": "2026-12-02T13:53:59Z"
+      },
+      "110108a2-7264-419c-96b1-8dfa07d77840": {
+        "addedBy": "anton-256",
+        "addedAt": "2026-12-02T13:53:59Z"
+      },
+      "1ebc09bb-67b8-4796-980d-8b97ac452bc6": {
+        "addedBy": "anton-256",
+        "addedAt": "2026-12-02T13:53:59Z"
+      },
+      "23a4fd52-52d0-4759-a4e4-8e4e2878d543": {
+        "addedBy": "anton-256",
+        "addedAt": "2026-12-02T13:53:59Z"
+      },
+      "25854d62-d087-4ced-a1b2-2d41d05c8743": {
+        "addedBy": "anton-256",
+        "addedAt": "2026-12-02T13:53:59Z"
+      },
+      "268c6a3c-a3d0-4c9a-b906-07f4c8f19f01": {
+        "addedBy": "anton-256",
+        "addedAt": "2026-12-02T13:53:59Z"
+      },
+      "35242b21-2849-4a2d-b1cb-08c24a1381c2": {
+        "addedBy": "anton-256",
+        "addedAt": "2026-12-02T13:53:59Z"
+      },
+      "4c68201a-0714-42ee-b568-811cad1df966": {
+        "addedBy": "anton-256",
+        "addedAt": "2026-12-02T13:53:59Z"
+      },
+      "55463e4f-2160-454f-9af6-962e64b607a3": {
+        "addedBy": "anton-256",
+        "addedAt": "2026-12-02T13:53:59Z"
+      },
+      "82763298-18ca-4211-b69f-b60be720f85b": {
+        "addedBy": "anton-256",
+        "addedAt": "2026-12-02T13:53:59Z"
+      },
+      "8a377fb8-8080-4666-ba5f-bf9853a16ab5": {
+        "addedBy": "anton-256",
+        "addedAt": "2026-12-02T13:53:59Z"
+      },
+      "8a7ec108-8c18-4278-a796-da80cfee2e72": {
+        "addedBy": "anton-256",
+        "addedAt": "2026-12-02T13:53:59Z"
+      },
+      "8bf62ad9-2c5e-44f6-bc9b-6b7a078d6966": {
+        "addedBy": "anton-256",
+        "addedAt": "2026-12-02T13:53:59Z"
+      },
+      "9ac3c569-9206-4054-9060-1ae8df6ea03a": {
+        "addedBy": "anton-256",
+        "addedAt": "2026-12-02T13:53:59Z"
+      },
+      "a084669c-e146-44dd-8c63-fa377e9a0a8e": {
+        "addedBy": "anton-256",
+        "addedAt": "2026-12-02T13:53:59Z"
+      },
+      "a38de14e-60ab-4d56-9d3e-485223b7ce9e": {
+        "addedBy": "anton-256",
+        "addedAt": "2026-12-02T13:53:59Z"
+      },
+      "b0e9d654-a0b3-4ca8-a6fb-1f56b96f5920": {
+        "addedBy": "anton-256",
+        "addedAt": "2026-12-02T13:53:59Z"
+      },
+      "c8b7c6e7-9042-4514-8fef-9ef8b3b6957f": {
+        "addedBy": "anton-256",
+        "addedAt": "2026-12-02T13:53:59Z"
+      },
+      "cdf2e66f-7ab0-4fc9-945d-b3e2974a87c3": {
+        "addedBy": "anton-256",
+        "addedAt": "2026-12-02T13:53:59Z"
+      },
+      "d0927d44-3691-4462-b527-9c84aa97c3e1": {
+        "addedBy": "anton-256",
+        "addedAt": "2026-12-02T13:53:59Z"
+      },
+      "d3aff414-50ae-47c4-8ba0-f48a9b1b6f95": {
+        "addedBy": "anton-256",
+        "addedAt": "2026-12-02T13:53:59Z"
+      },
+      "d7cc47fd-6ac4-49ea-aba5-e7e8b103cd3e": {
+        "addedBy": "anton-256",
+        "addedAt": "2026-12-02T13:53:59Z"
+      },
+      "dbe3f20a-626d-41f9-b052-6c02805c60e8": {
+        "addedBy": "anton-256",
+        "addedAt": "2026-12-02T13:53:59Z"
+      },
+      "de68535f-4b8d-40a8-a0f8-43cb3c802584": {
+        "addedBy": "anton-256",
+        "addedAt": "2026-12-02T13:53:59Z"
+      },
+      "e163d86d-3581-49c6-a80a-694921d27f99": {
+        "addedBy": "anton-256",
+        "addedAt": "2026-12-02T13:53:59Z"
+      },
+      "e5ba1809-849a-45b6-a6a4-5fcc45d51d9b": {
+        "addedBy": "anton-256",
+        "addedAt": "2026-12-02T13:53:59Z"
+      },
+      "e8fd3c8f-77c5-4a5b-b434-ef0ad4f8b88a": {
+        "addedBy": "anton-256",
+        "addedAt": "2026-12-02T13:53:59Z"
+      },
+      "f24211a7-b4ba-4e6a-a3f5-a8ff424a09cb": {
+        "addedBy": "anton-256",
+        "addedAt": "2026-12-02T13:53:59Z"
+      },
+      "f2bb0980-ba95-41ff-8406-169f0e733b8e": {
+        "addedBy": "anton-256",
+        "addedAt": "2026-12-02T13:53:59Z"
+      },
+      "f53c61cc-ac73-4600-a539-50c1269ee0eb": {
+        "addedBy": "anton-256",
+        "addedAt": "2026-12-02T13:53:59Z"
+      },
+      "fe66ef76-d5fe-489f-8f71-2cb27bb975fa": {
+        "addedBy": "anton-256",
+        "addedAt": "2026-12-02T13:53:59Z"
+      }
     }
   },
-  "exportedAt": "2026-11-29T20:19:52.797Z",
+  "exportedAt": "2026-12-02T13:53:58.767Z",
   "version": "2.0.0",
   "editorVersion": "8.9.4"
 }
