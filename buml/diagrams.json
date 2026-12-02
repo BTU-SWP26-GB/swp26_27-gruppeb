@@ -1,12 +1,12 @@
 {
   "project": {
-    "id": "e128d114-226f-432c-8011-a4f9d86f5b09",
+    "id": "project_1795984074016_srgb9zumf",
     "type": "Project",
     "schemaVersion": 6,
     "name": "swp26_27-GruppeB",
     "description": "",
     "owner": "Pascal Rosemeier",
-    "createdAt": "2026-11-29T20:19:52.357Z",
+    "createdAt": "2026-11-29T20:27:54.016Z",
     "currentDiagramType": "ClassDiagram",
     "currentDiagramIndices": {
       "ClassDiagram": 0,
@@ -15,12 +15,12 @@
       "AgentDiagram": 0,
       "ComponentDiagram": 0,
       "DeploymentDiagram": 0,
+      "NNDiagram": 0,
       "UserDiagram": 0,
       "GUINoCodeDiagram": 0,
-      "KnowledgeGraphDiagram": 0,
       "QuantumCircuitDiagram": 0,
-      "NNDiagram": 0,
-      "BPMN": 0
+      "BPMN": 0,
+      "KnowledgeGraphDiagram": 0
     },
     "diagrams": {},
     "settings": {
@@ -44,7 +44,7 @@
       "preferredInterface": "model"
     }
   },
-  "exportedAt": "2026-11-29T20:19:52.797Z",
+  "exportedAt": "2026-12-02T19:07:04.731Z",
   "version": "2.0.0",
   "editorVersion": "8.9.4"
 }
