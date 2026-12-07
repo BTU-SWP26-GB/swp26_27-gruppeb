@@ -36,6 +36,14 @@ ProjectType: Enumeration = Enumeration(
     }
 )
 
+Usertype: Enumeration = Enumeration(
+    name="Usertype",
+    literals={
+            EnumerationLiteral(name="User"),
+			EnumerationLiteral(name="Admin")
+    }
+)
+
 # Classes
 User = Class(name="User")
 Project = Class(name="Project")
@@ -43,17 +51,27 @@ Comment = Class(name="Comment")
 
 # User class attributes and methods
 User_username: Property = Property(name="username", type=StringType, is_optional=True)
-User_email: Property = Property(name="email", type=StringType)
+User_email: Property = Property(name="email", type=StringType, is_id=True)
 User_firstName: Property = Property(name="firstName", type=StringType, is_optional=True)
 User_lastName: Property = Property(name="lastName", type=StringType, is_optional=True)
 User_studentid: Property = Property(name="studentid", type=IntegerType, is_optional=True)
-User.attributes={User_email, User_firstName, User_lastName, User_studentid, User_username}
+User_userType: Property = Property(name="userType", type=Usertype, default_value="User")
+User_m_anonimize: Method = Method(name="anonimize", parameters=[], type=StringType, implementation_type=MethodImplementationType.CODE)
+User_m_anonimize.code = """def anonimize(self):
+    print(self)
+	\"\"\"Add your docstring here.\"\"\"
+    # Add your implementation here
+    self.username=""
+"""
+User.attributes={User_email, User_firstName, User_lastName, User_studentid, User_userType, User_username}
+User.methods={User_m_anonimize}
 
 # Project class attributes and methods
-Project_name: Property = Property(name="name", type=StringType)
+Project_name: Property = Property(name="name", type=StringType, is_id=True)
 Project_description: Property = Property(name="description", type=StringType, is_optional=True)
-Project_status: Property = Property(name="status", type=StringType)
-Project.attributes={Project_description, Project_name, Project_status}
+Project_status: Property = Property(name="status", type=ProjectStatus, default_value="proposed")
+Project_type: Property = Property(name="type", type=ProjectType)
+Project.attributes={Project_description, Project_name, Project_status, Project_type}
 
 # Comment class attributes and methods
 Comment_content: Property = Property(name="content", type=StringType)
@@ -61,15 +79,15 @@ Comment_ispublic: Property = Property(name="ispublic", type=BooleanType)
 Comment.attributes={Comment_content, Comment_ispublic}
 
 # Relationships
-User_Project: BinaryAssociation = BinaryAssociation(
-    name="User_Project",
+developers: BinaryAssociation = BinaryAssociation(
+    name="developers",
     ends={
         Property(name="developer", type=User, multiplicity=Multiplicity(0, 9999)),
         Property(name="project", type=Project, multiplicity=Multiplicity(0, 9999))
     }
 )
-Project_User: BinaryAssociation = BinaryAssociation(
-    name="Project_User",
+managers: BinaryAssociation = BinaryAssociation(
+    name="managers",
     ends={
         Property(name="project_1", type=Project, multiplicity=Multiplicity(0, 9999)),
         Property(name="manager", type=User, multiplicity=Multiplicity(1, 9999))
@@ -93,8 +111,8 @@ Comment_Project: BinaryAssociation = BinaryAssociation(
 # Domain Model
 domain_model = DomainModel(
     name="Class_Diagram",
-    types={User, Project, Comment, ProjectStatus, ProjectType},
-    associations={User_Project, Project_User, Comment_User, Comment_Project},
+    types={User, Project, Comment, ProjectStatus, ProjectType, Usertype},
+    associations={developers, managers, Comment_User, Comment_Project},
     generalizations=set(),
     metadata=None
 )
@@ -252,7 +270,8 @@ table_user_0 = Table(
     styling=Styling(size=Size(width="100%", min_height="400px", unit_size=UnitSize.PERCENTAGE), color=Color(color_palette="default", primary_color="#2c3e50")),
     component_id="table-user-0",
     display_order=2,
-    custom_attributes={"chart-color": "#2c3e50", "chart-title": "User List", "data-source": "f2bb0980-ba95-41ff-8406-169f0e733b8e", "show-header": "true", "striped-rows": "false", "show-pagination": "true", "rows-per-page": "5", "action-buttons": "true", "columns": [{'field': 'username', 'label': 'Username', 'columnType': 'field', '_expanded': False}, {'field': 'email', 'label': 'Email', 'columnType': 'field', '_expanded': False}, {'field': 'firstName', 'label': 'FirstName', 'columnType': 'field', '_expanded': False}, {'field': 'lastName', 'label': 'LastName', 'columnType': 'field', '_expanded': False}, {'field': 'studentid', 'label': 'Studentid', 'columnType': 'field', '_expanded': False}, {'field': 'Project', 'label': 'Project', 'columnType': 'lookup', 'lookupEntity': 'f24211a7-b4ba-4e6a-a3f5-a8ff424a09cb', 'lookupField': 'name', '_expanded': False}, {'field': 'Project', 'label': 'Project', 'columnType': 'lookup', 'lookupEntity': 'f24211a7-b4ba-4e6a-a3f5-a8ff424a09cb', 'lookupField': 'name', '_expanded': False}, {'field': 'Comment', 'label': 'Comment', 'columnType': 'lookup', 'lookupEntity': 'd7cc47fd-6ac4-49ea-aba5-e7e8b103cd3e', 'lookupField': 'content', '_expanded': False}], "id": "table-user-0", "filter": ""}
+    css_classes=["has-data-binding"],
+    custom_attributes={"chart-color": "#2c3e50", "chart-title": "User List", "data-source": "f2bb0980-ba95-41ff-8406-169f0e733b8e", "show-header": True, "striped-rows": "false", "show-pagination": True, "rows-per-page": "5", "action-buttons": True, "columns": [{'field': 'username', 'label': 'Username', 'columnType': 'field', '_expanded': False}, {'field': 'email', 'label': 'Email', 'columnType': 'field', '_expanded': False}, {'field': 'firstName', 'label': 'FirstName', 'columnType': 'field', '_expanded': False}, {'field': 'lastName', 'label': 'LastName', 'columnType': 'field', '_expanded': False}, {'field': 'studentid', 'label': 'Studentid', 'columnType': 'field', '_expanded': False}, {'field': 'Project', 'label': 'Project', 'columnType': 'lookup', 'lookupEntity': 'f24211a7-b4ba-4e6a-a3f5-a8ff424a09cb', 'lookupField': 'name', '_expanded': False}, {'field': 'Project', 'label': 'Project', 'columnType': 'lookup', 'lookupEntity': 'f24211a7-b4ba-4e6a-a3f5-a8ff424a09cb', 'lookupField': 'name', '_expanded': False}, {'field': 'Comment', 'label': 'Comment', 'columnType': 'lookup', 'lookupEntity': 'd7cc47fd-6ac4-49ea-aba5-e7e8b103cd3e', 'lookupField': 'content', '_expanded': False}], "id": "table-user-0", "filter": ""}
 )
 table_user_0_binding = None
 try:
@@ -406,11 +425,12 @@ table_project_1 = Table(
     styling=Styling(size=Size(width="100%", min_height="400px", unit_size=UnitSize.PERCENTAGE), color=Color(color_palette="default", primary_color="#2c3e50")),
     component_id="table-project-1",
     display_order=2,
-    custom_attributes={"chart-color": "#2c3e50", "chart-title": "Project List", "data-source": "f24211a7-b4ba-4e6a-a3f5-a8ff424a09cb", "show-header": "true", "striped-rows": "false", "show-pagination": "true", "rows-per-page": "5", "action-buttons": "true", "columns": [{'field': 'name', 'label': 'Name', 'columnType': 'field', '_expanded': False}, {'field': 'description', 'label': 'Description', 'columnType': 'field', '_expanded': False}, {'field': 'status', 'label': 'Status', 'columnType': 'field', '_expanded': False}, {'field': 'developer', 'label': 'Developer', 'columnType': 'lookup', 'lookupEntity': 'f2bb0980-ba95-41ff-8406-169f0e733b8e', 'lookupField': 'username', '_expanded': False}, {'field': 'manager', 'label': 'Manager', 'columnType': 'lookup', 'lookupEntity': 'f2bb0980-ba95-41ff-8406-169f0e733b8e', 'lookupField': 'username', '_expanded': False}, {'field': 'Comment', 'label': 'Comment', 'columnType': 'lookup', 'lookupEntity': 'd7cc47fd-6ac4-49ea-aba5-e7e8b103cd3e', 'lookupField': 'content', '_expanded': False}, {'field': 'ProjectStatus', 'label': 'ProjectStatus', 'columnType': 'lookup', 'lookupEntity': 'f53c61cc-ac73-4600-a539-50c1269ee0eb', 'lookupField': '', '_expanded': False}, {'field': 'ProjectType', 'label': 'ProjectType', 'columnType': 'lookup', 'lookupEntity': 'c8b7c6e7-9042-4514-8fef-9ef8b3b6957f', 'lookupField': '', '_expanded': False}], "id": "table-project-1", "filter": ""}
+    css_classes=["has-data-binding"],
+    custom_attributes={"chart-color": "#2c3e50", "chart-title": "Project List", "data-source": "f24211a7-b4ba-4e6a-a3f5-a8ff424a09cb", "show-header": "true", "striped-rows": "false", "show-pagination": "true", "rows-per-page": "5", "action-buttons": "true", "columns": [{'field': 'name', 'label': 'Name', 'columnType': 'field', '_expanded': False}, {'field': 'description', 'label': 'Description', 'columnType': 'field', '_expanded': False}, {'field': 'status', 'label': 'Status', 'columnType': 'field', '_expanded': False}, {'field': 'developer', 'label': 'Developer', 'columnType': 'lookup', 'lookupEntity': 'f2bb0980-ba95-41ff-8406-169f0e733b8e', 'lookupField': 'username', '_expanded': False}, {'field': 'manager', 'label': 'Manager', 'columnType': 'lookup', 'lookupEntity': 'f2bb0980-ba95-41ff-8406-169f0e733b8e', 'lookupField': 'username', '_expanded': False}, {'field': 'Comment', 'label': 'Comment', 'columnType': 'lookup', 'lookupEntity': 'd7cc47fd-6ac4-49ea-aba5-e7e8b103cd3e', 'lookupField': 'content', '_expanded': False}, {'field': 'ProjectStatus', 'label': 'ProjectStatus', 'columnType': 'lookup', 'lookupEntity': 'f53c61cc-ac73-4600-a539-50c1269ee0eb', 'lookupField': '', '_expanded': False}, {'field': 'ProjectType', 'label': 'ProjectType', 'columnType': 'lookup', 'lookupEntity': 'c8b7c6e7-9042-4514-8fef-9ef8b3b6957f', 'lookupField': '', '_expanded': False}], "id": "table-project-1", "filter": "", "label-field": "name", "value-field": "name"}
 )
 table_project_1_binding = None
 try:
-    table_project_1_binding = build_data_binding(domain_model, "Project", name="ProjectDataBinding")
+    table_project_1_binding = build_data_binding(domain_model, "Project", label_field="name", name="ProjectDataBinding")
 except NameError:
     pass
 table_project_1.data_binding = table_project_1_binding
@@ -445,7 +465,7 @@ wrapper_3 = Screen(name="wrapper_3", description="Comment", view_elements=set(),
 wrapper_3.component_id = "page-comment-2"
 iiz1h = Text(
     name="iiz1h",
-    content="BESSER",
+    content="SCHLECHTER",
     description="Text element",
     styling=Styling(size=Size(font_size="24px", font_weight="bold", margin_top="0", margin_bottom="30px"), color=Color(color_palette="default")),
     component_id="iiz1h",
@@ -518,34 +538,34 @@ ipewt = ViewContainer(
 )
 ipewt_layout = Layout(layout_type=LayoutType.FLEX, flex_direction="column")
 ipewt.layout = ipewt_layout
-iaegd = Text(
-    name="iaegd",
+iaegd_2 = Text(
+    name="iaegd_2",
     content="Comment",
     description="Text element",
     styling=Styling(size=Size(font_size="32px", margin_top="0", margin_bottom="10px"), color=Color(text_color="#333", color_palette="default")),
-    component_id="iaegd",
+    component_id="iaegd-2",
     tag_name="h1",
     display_order=0,
-    custom_attributes={"id": "iaegd"}
+    custom_attributes={"id": "iaegd-2"}
 )
-igr3o = Text(
-    name="igr3o",
+igr3o_2 = Text(
+    name="igr3o_2",
     content="Manage Comment data",
     description="Text element",
     styling=Styling(size=Size(margin_bottom="30px"), color=Color(text_color="#666", color_palette="default")),
-    component_id="igr3o",
+    component_id="igr3o-2",
     tag_name="p",
     display_order=1,
-    custom_attributes={"id": "igr3o"}
+    custom_attributes={"id": "igr3o-2"}
 )
-table_comment_2_col_0 = FieldColumn(label="Content", field=Comment_content)
-table_comment_2_col_1 = FieldColumn(label="Ispublic", field=Comment_ispublic)
-table_comment_2_col_2_path = bind_association_end(domain_model, "user")
-table_comment_2_col_2 = LookupColumn(label="User", path=table_comment_2_col_2_path, field=User_username)
-table_comment_2_col_3_path = bind_association_end(domain_model, "project")
-table_comment_2_col_3 = LookupColumn(label="Project", path=table_comment_2_col_3_path, field=Project_name)
-table_comment_2 = Table(
-    name="table_comment_2",
+table_comment_2_2_col_0 = FieldColumn(label="Content", field=Comment_content)
+table_comment_2_2_col_1 = FieldColumn(label="Ispublic", field=Comment_ispublic)
+table_comment_2_2_col_2_path = bind_association_end(domain_model, "user")
+table_comment_2_2_col_2 = LookupColumn(label="User", path=table_comment_2_2_col_2_path, field=User_username)
+table_comment_2_2_col_3_path = bind_association_end(domain_model, "project")
+table_comment_2_2_col_3 = LookupColumn(label="Project", path=table_comment_2_2_col_3_path, field=Project_name)
+table_comment_2_2 = Table(
+    name="table_comment_2_2",
     title="Comment List",
     primary_color="#2c3e50",
     show_header=True,
@@ -553,35 +573,35 @@ table_comment_2 = Table(
     show_pagination=True,
     rows_per_page=5,
     action_buttons=True,
-    columns=[table_comment_2_col_0, table_comment_2_col_1, table_comment_2_col_2, table_comment_2_col_3],
+    columns=[table_comment_2_2_col_0, table_comment_2_2_col_1, table_comment_2_2_col_2, table_comment_2_2_col_3],
     styling=Styling(size=Size(width="100%", min_height="400px", unit_size=UnitSize.PERCENTAGE), color=Color(color_palette="default", primary_color="#2c3e50")),
-    component_id="table-comment-2",
+    component_id="table-comment-2-2",
     display_order=2,
     css_classes=["has-data-binding"],
-    custom_attributes={"chart-color": "#2c3e50", "chart-title": "Comment List", "data-source": "d7cc47fd-6ac4-49ea-aba5-e7e8b103cd3e", "show-header": "true", "striped-rows": "false", "show-pagination": "true", "rows-per-page": "5", "action-buttons": "true", "columns": [{'field': 'content', 'label': 'Content', 'columnType': 'field', '_expanded': False}, {'field': 'ispublic', 'label': 'Ispublic', 'columnType': 'field', '_expanded': False}, {'field': 'User', 'label': 'User', 'columnType': 'lookup', 'lookupEntity': 'f2bb0980-ba95-41ff-8406-169f0e733b8e', 'lookupField': 'username', '_expanded': False}, {'field': 'Project', 'label': 'Project', 'columnType': 'lookup', 'lookupEntity': 'f24211a7-b4ba-4e6a-a3f5-a8ff424a09cb', 'lookupField': 'name', '_expanded': False}], "id": "table-comment-2", "filter": ""}
+    custom_attributes={"chart-color": "#2c3e50", "chart-title": "Comment List", "data-source": "d7cc47fd-6ac4-49ea-aba5-e7e8b103cd3e", "show-header": "true", "striped-rows": "false", "show-pagination": "true", "rows-per-page": "5", "action-buttons": "true", "columns": [{'field': 'content', 'label': 'Content', 'columnType': 'field', '_expanded': False}, {'field': 'ispublic', 'label': 'Ispublic', 'columnType': 'field', '_expanded': False}, {'field': 'User', 'label': 'User', 'columnType': 'lookup', 'lookupEntity': 'f2bb0980-ba95-41ff-8406-169f0e733b8e', 'lookupField': 'username', '_expanded': False}, {'field': 'Project', 'label': 'Project', 'columnType': 'lookup', 'lookupEntity': 'f24211a7-b4ba-4e6a-a3f5-a8ff424a09cb', 'lookupField': 'name', '_expanded': False}], "id": "table-comment-2-2", "filter": ""}
 )
-table_comment_2_binding = None
+table_comment_2_2_binding = None
 try:
-    table_comment_2_binding = build_data_binding(domain_model, "Comment", name="CommentDataBinding")
+    table_comment_2_2_binding = build_data_binding(domain_model, "Comment", name="CommentDataBinding")
 except NameError:
     pass
-table_comment_2.data_binding = table_comment_2_binding
-i7ngt = ViewContainer(
-    name="i7ngt",
+table_comment_2_2.data_binding = table_comment_2_2_binding
+i7ngt_2 = ViewContainer(
+    name="i7ngt_2",
     description="main container",
-    view_elements={iaegd, igr3o, table_comment_2},
+    view_elements={iaegd_2, igr3o_2, table_comment_2_2},
     styling=Styling(size=Size(padding="40px"), position=Position(overflow_y="auto"), color=Color(background_color="#f5f5f5", color_palette="default"), layout=Layout(flex="1")),
-    component_id="i7ngt",
+    component_id="i7ngt-2",
     tag_name="main",
     display_order=1,
-    custom_attributes={"id": "i7ngt"}
+    custom_attributes={"id": "i7ngt-2"}
 )
-i7ngt_layout = Layout(flex="1")
-i7ngt.layout = i7ngt_layout
+i7ngt_2_layout = Layout(flex="1")
+i7ngt_2.layout = i7ngt_2_layout
 i4gjw = ViewContainer(
     name="i4gjw",
     description=" component",
-    view_elements={ipewt, i7ngt},
+    view_elements={ipewt, i7ngt_2},
     styling=Styling(size=Size(height="100vh", font_family="Arial, sans-serif"), position=Position(display="flex"), color=Color(color_palette="default"), layout=Layout(layout_type=LayoutType.FLEX)),
     component_id="i4gjw",
     display_order=0,
@@ -591,9 +611,60 @@ i4gjw_layout = Layout(layout_type=LayoutType.FLEX)
 i4gjw.layout = i4gjw_layout
 wrapper_3.view_elements = {i4gjw}
 
+
+# Screen: wrapper_4
+wrapper_4 = Screen(name="wrapper_4", description="login", view_elements=set(), route_path="/login", screen_size="Medium")
+wrapper_4.component_id = "login-1796250417129"
+component = ViewComponent(
+    name="Component",
+    description=" component",
+    display_order=0,
+    css_classes=["ds-container"]
+)
+gui_input_text = InputField(
+    name="gui_input_text",
+    description="Text input",
+    field_type=InputFieldType.Text,
+    tag_name="input",
+    display_order=0,
+    css_classes=["gui-input-field", "ds-field"],
+    custom_attributes={"data-gui-type": "text", "data-gui-component": "gui-input-text", "data-label": "", "data-placeholder": "", "data-field-name": "", "data-required": "false", "data-min": "", "data-max": "", "data-step": ""}
+)
+gui_input_password = InputField(
+    name="gui_input_password",
+    description="Password input",
+    field_type=InputFieldType.Password,
+    tag_name="input",
+    display_order=1,
+    css_classes=["gui-input-field", "ds-field"],
+    custom_attributes={"data-gui-type": "password", "data-gui-component": "gui-input-password", "data-label": "", "data-placeholder": "", "data-field-name": "", "data-required": "false", "data-min": "", "data-max": "", "data-step": ""}
+)
+irz3bu = Form(
+    name="irz3bu",
+    description="Form component",
+    inputFields={gui_input_text, gui_input_password},
+    submit_label="Button",
+    styling=Styling(size=Size(min_height="120px"), color=Color(color_palette="default")),
+    component_id="irz3bu",
+    tag_name="form",
+    display_order=1,
+    css_classes=["gui-form", "ds-card"],
+    custom_attributes={"data-gui-type": "Form", "method": "POST", "id": "irz3bu", "data-submit-class": "action-button-component"}
+)
+section = ViewContainer(
+    name="section",
+    description="section container",
+    view_elements={component, irz3bu},
+    component_id="container_section",
+    tag_name="section",
+    display_order=0,
+    css_classes=["ds-section"]
+)
+wrapper_4.view_elements = {section}
+
 gui_module = Module(
     name="GUI_Module",
-    screens={wrapper, wrapper_2, wrapper_3}
+    screens={wrapper, wrapper_2, wrapper_3, wrapper_4}
 )
 
 # GUI Model
@@ -640,5 +711,10 @@ gui_model = GUIModel(
         ".ds-input{width:100%;padding-top:0.5rem;padding-right:0.75rem;padding-bottom:0.5rem;padding-left:0.75rem;background-color:rgb(255, 255, 255);border-top-width:1px;border-right-width:1px;border-bottom-width:1px;border-left-width:1px;border-top-style:solid;border-right-style:solid;border-bottom-style:solid;border-left-style:solid;border-top-color:rgb(226, 232, 240);border-right-color:rgb(226, 232, 240);border-bottom-color:rgb(226, 232, 240);border-left-color:rgb(226, 232, 240);border-image-source:none;border-image-slice:100%;border-image-width:1;border-image-outset:0;border-image-repeat:stretch;border-top-left-radius:8px;border-top-right-radius:8px;border-bottom-right-radius:8px;border-bottom-left-radius:8px;color:rgb(15, 23, 42);font-family:Inter, -apple-system, BlinkMacSystemFont, \"Segoe UI\", Roboto, Helvetica, Arial, sans-serif;font-size:1rem}\n"
         ".ds-input:focus{outline-color:initial;outline-style:none;outline-width:initial;border-top-color:rgb(37, 99, 235);border-right-color:rgb(37, 99, 235);border-bottom-color:rgb(37, 99, 235);border-left-color:rgb(37, 99, 235);box-shadow:rgba(37, 99, 235, 0.15) 0px 0px 0px 3px}\n"
         ".ds-footer{background-color:rgb(71, 85, 105);color:rgb(255, 255, 255);padding-top:2.5rem;padding-right:1rem;padding-bottom:2.5rem;padding-left:1rem;font-size:0.875rem}\n"
+        ".gjs-row{display:table;padding-top:10px;padding-right:10px;padding-bottom:10px;padding-left:10px;width:100%}\n"
+        "@media (max-width: 768px){.gjs-cell{width:100%;display:block}.gjs-cell30{width:100%;display:block}.gjs-cell70{width:100%;display:block}}\n"
+        ".gjs-cell{width:8%;display:table-cell;height:75px}\n"
+        ".gjs-cell30{width:30%}\n"
+        ".gjs-cell70{width:70%}\n"
     )
 )

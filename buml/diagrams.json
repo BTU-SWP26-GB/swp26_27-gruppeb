@@ -7,7 +7,7 @@
     "description": "",
     "owner": "Pascal Rosemeier",
     "createdAt": "2026-12-02T19:43:50.491Z",
-    "currentDiagramType": "ClassDiagram",
+    "currentDiagramType": "GUINoCodeDiagram",
     "currentDiagramIndices": {
       "ClassDiagram": 0,
       "ObjectDiagram": 0,
@@ -948,7 +948,7 @@
             },
             "assessments": {}
           },
-          "lastUpdate": "2026-12-07T14:30:15.678Z"
+          "lastUpdate": "2026-12-07T14:32:58.440Z"
         }
       ],
       "GUINoCodeDiagram": [
@@ -1088,63 +1088,6 @@
                                       "content": "Manage User data"
                                     }
                                   ]
-                                },
-                                {
-                                  "type": "action-button",
-                                  "content": "change stuff",
-                                  "style": "",
-                                  "classes": [
-                                    "action-button-component"
-                                  ],
-                                  "attributes": {
-                                    "type": "button",
-                                    "id": "iq2nsm",
-                                    "data-action-type": "update",
-                                    "data-confirmation": "false",
-                                    "data-confirmation-message": "Are you sure?",
-                                    "button-label": "change stuff",
-                                    "data-entity-class": "f2bb0980-ba95-41ff-8406-169f0e733b8e",
-                                    "data-instance-source": "table-user-0"
-                                  },
-                                  "button-label": "change stuff",
-                                  "action-type": "update",
-                                  "components": [
-                                    {
-                                      "type": "textnode",
-                                      "content": "change stuff"
-                                    }
-                                  ],
-                                  "entity-class": "f2bb0980-ba95-41ff-8406-169f0e733b8e",
-                                  "instance-source": "table-user-0"
-                                },
-                                {
-                                  "type": "action-button",
-                                  "style": "",
-                                  "classes": [
-                                    "action-button-component"
-                                  ],
-                                  "attributes": {
-                                    "type": "button",
-                                    "id": "i21qjj",
-                                    "data-action-type": "run-method",
-                                    "data-confirmation": "true",
-                                    "data-confirmation-message": "Are you sure?",
-                                    "button-label": "Button",
-                                    "data-method-class": "f2bb0980-ba95-41ff-8406-169f0e733b8e",
-                                    "data-method-name": "4cd14ade-64d8-4a24-b856-fddc4637ba65",
-                                    "data-instance-source": "table-user-0"
-                                  },
-                                  "action-type": "run-method",
-                                  "confirmation-required": true,
-                                  "components": [
-                                    {
-                                      "type": "textnode",
-                                      "content": "Button"
-                                    }
-                                  ],
-                                  "method-class": "f2bb0980-ba95-41ff-8406-169f0e733b8e",
-                                  "method": "4cd14ade-64d8-4a24-b856-fddc4637ba65",
-                                  "instance-source": "table-user-0"
                                 },
                                 {
                                   "type": "table",
@@ -1964,346 +1907,6 @@
                 ],
                 "id": "page-comment-2",
                 "route_path": "/comment"
-              },
-              {
-                "name": "Comments",
-                "frames": [
-                  {
-                    "component": {
-                      "type": "wrapper",
-                      "stylable": [
-                        "background",
-                        "background-color",
-                        "background-image",
-                        "background-repeat",
-                        "background-attachment",
-                        "background-position",
-                        "background-size"
-                      ],
-                      "attributes": {
-                        "id": "isvvb"
-                      },
-                      "components": [
-                        {
-                          "name": "Row",
-                          "droppable": ".gjs-cell",
-                          "resizable": {
-                            "tl": 0,
-                            "tc": 0,
-                            "tr": 0,
-                            "cl": 0,
-                            "cr": 0,
-                            "bl": 0,
-                            "br": 0,
-                            "minDim": 1
-                          },
-                          "classes": [
-                            {
-                              "name": "gjs-row",
-                              "private": 1
-                            }
-                          ],
-                          "attributes": {
-                            "id": "ih0zc"
-                          },
-                          "components": [
-                            {
-                              "name": "Cell",
-                              "draggable": ".gjs-row",
-                              "resizable": {
-                                "tl": 0,
-                                "tc": 0,
-                                "tr": 0,
-                                "cl": 0,
-                                "cr": 1,
-                                "bl": 0,
-                                "br": 0,
-                                "minDim": 1,
-                                "bc": 0,
-                                "currentUnit": 1,
-                                "step": 0.2
-                              },
-                              "classes": [
-                                {
-                                  "name": "gjs-cell",
-                                  "private": 1
-                                }
-                              ],
-                              "attributes": {
-                                "id": "io0pn"
-                              },
-                              "components": [
-                                {
-                                  "tagName": "nav",
-                                  "classes": [
-                                    "ds-nav"
-                                  ],
-                                  "components": [
-                                    {
-                                      "tagName": "strong",
-                                      "type": "text",
-                                      "components": [
-                                        {
-                                          "type": "textnode",
-                                          "content": "Your App"
-                                        }
-                                      ]
-                                    },
-                                    {
-                                      "attributes": {
-                                        "id": "i3jjm"
-                                      },
-                                      "components": [
-                                        {
-                                          "type": "link",
-                                          "classes": [
-                                            "ds-btn"
-                                          ],
-                                          "attributes": {
-                                            "href": "#"
-                                          },
-                                          "components": [
-                                            {
-                                              "type": "textnode",
-                                              "content": "Home"
-                                            }
-                                          ]
-                                        },
-                                        {
-                                          "type": "link",
-                                          "classes": [
-                                            "ds-btn"
-                                          ],
-                                          "attributes": {
-                                            "href": "#"
-                                          },
-                                          "components": [
-                                            {
-                                              "type": "textnode",
-                                              "content": "About"
-                                            }
-                                          ]
-                                        },
-                                        {
-                                          "type": "link",
-                                          "classes": [
-                                            "ds-btn",
-                                            "ds-btn-primary"
-                                          ],
-                                          "attributes": {
-                                            "href": "#"
-                                          },
-                                          "components": [
-                                            {
-                                              "type": "textnode",
-                                              "content": "Sign in"
-                                            }
-                                          ]
-                                        }
-                                      ]
-                                    }
-                                  ]
-                                }
-                              ]
-                            },
-                            {
-                              "name": "Cell",
-                              "draggable": ".gjs-row",
-                              "resizable": {
-                                "tl": 0,
-                                "tc": 0,
-                                "tr": 0,
-                                "cl": 0,
-                                "cr": 1,
-                                "bl": 0,
-                                "br": 0,
-                                "minDim": 1,
-                                "bc": 0,
-                                "currentUnit": 1,
-                                "step": 0.2
-                              },
-                              "classes": [
-                                {
-                                  "name": "gjs-cell",
-                                  "private": 1
-                                }
-                              ],
-                              "attributes": {
-                                "id": "igefh"
-                              },
-                              "components": [
-                                {
-                                  "type": "table",
-                                  "style": "",
-                                  "classes": [
-                                    "table-component",
-                                    "has-data-binding"
-                                  ],
-                                  "attributes": {
-                                    "chart-color": "#2c3e50",
-                                    "chart-title": "Table Title",
-                                    "data-source": "d7cc47fd-6ac4-49ea-aba5-e7e8b103cd3e",
-                                    "show-header": true,
-                                    "striped-rows": false,
-                                    "show-pagination": true,
-                                    "rows-per-page": 5,
-                                    "action-buttons": false,
-                                    "columns": [
-                                      {
-                                        "field": "content",
-                                        "label": "Content",
-                                        "columnType": "field",
-                                        "_expanded": false
-                                      },
-                                      {
-                                        "field": "ispublic",
-                                        "label": "Ispublic",
-                                        "columnType": "field",
-                                        "_expanded": false
-                                      },
-                                      {
-                                        "field": "User",
-                                        "label": "User",
-                                        "columnType": "lookup",
-                                        "lookupEntity": "f2bb0980-ba95-41ff-8406-169f0e733b8e",
-                                        "lookupField": "username",
-                                        "_expanded": false
-                                      },
-                                      {
-                                        "field": "Project",
-                                        "label": "Project",
-                                        "columnType": "lookup",
-                                        "lookupEntity": "f24211a7-b4ba-4e6a-a3f5-a8ff424a09cb",
-                                        "lookupField": "name",
-                                        "_expanded": false
-                                      },
-                                      {
-                                        "field": "",
-                                        "label": "Column 5",
-                                        "columnType": "expression",
-                                        "_expanded": true,
-                                        "expression": "Project"
-                                      },
-                                      {
-                                        "field": "",
-                                        "label": "Column 6",
-                                        "columnType": "expression",
-                                        "_expanded": true,
-                                        "expression": "Project"
-                                      }
-                                    ],
-                                    "id": "ipy3s"
-                                  },
-                                  "components": [
-                                    {
-                                      "type": "tbody",
-                                      "draggable": [
-                                        "table"
-                                      ],
-                                      "droppable": [
-                                        "tr"
-                                      ],
-                                      "components": [
-                                        {
-                                          "type": "row",
-                                          "draggable": [
-                                            "thead",
-                                            "tbody",
-                                            "tfoot"
-                                          ],
-                                          "droppable": [
-                                            "th",
-                                            "td"
-                                          ],
-                                          "classes": [
-                                            "row"
-                                          ],
-                                          "components": [
-                                            {
-                                              "type": "cell",
-                                              "draggable": [
-                                                "tr"
-                                              ],
-                                              "classes": [
-                                                "cell"
-                                              ]
-                                            }
-                                          ]
-                                        }
-                                      ]
-                                    }
-                                  ],
-                                  "chart-color": "#2c3e50",
-                                  "chart-title": "Table Title",
-                                  "data-source": "d7cc47fd-6ac4-49ea-aba5-e7e8b103cd3e",
-                                  "show-header": true,
-                                  "striped-rows": false,
-                                  "show-pagination": true,
-                                  "rows-per-page": 5,
-                                  "action-buttons": false,
-                                  "columns": [
-                                    {
-                                      "field": "content",
-                                      "label": "Content",
-                                      "columnType": "field",
-                                      "_expanded": false
-                                    },
-                                    {
-                                      "field": "ispublic",
-                                      "label": "Ispublic",
-                                      "columnType": "field",
-                                      "_expanded": false
-                                    },
-                                    {
-                                      "field": "User",
-                                      "label": "User",
-                                      "columnType": "lookup",
-                                      "lookupEntity": "f2bb0980-ba95-41ff-8406-169f0e733b8e",
-                                      "lookupField": "username",
-                                      "_expanded": false
-                                    },
-                                    {
-                                      "field": "Project",
-                                      "label": "Project",
-                                      "columnType": "lookup",
-                                      "lookupEntity": "f24211a7-b4ba-4e6a-a3f5-a8ff424a09cb",
-                                      "lookupField": "name",
-                                      "_expanded": false
-                                    },
-                                    {
-                                      "field": "",
-                                      "label": "Column 5",
-                                      "columnType": "expression",
-                                      "_expanded": true,
-                                      "expression": "Project"
-                                    },
-                                    {
-                                      "field": "",
-                                      "label": "Column 6",
-                                      "columnType": "expression",
-                                      "_expanded": true,
-                                      "expression": "Project"
-                                    }
-                                  ],
-                                  "label-field": "",
-                                  "value-field": ""
-                                }
-                              ]
-                            }
-                          ]
-                        }
-                      ],
-                      "head": {
-                        "type": "head"
-                      },
-                      "docEl": {
-                        "tagName": "html"
-                      }
-                    },
-                    "id": "bEv7sv7sFeOsxY8i"
-                  }
-                ],
-                "id": "comments-1796242021314"
               },
               {
                 "name": "login",
@@ -3659,41 +3262,6 @@
               },
               {
                 "selectors": [
-                  "#io0pn"
-                ],
-                "style": {
-                  "width": "30%"
-                }
-              },
-              {
-                "selectors": [
-                  "#igefh"
-                ],
-                "style": {
-                  "width": "70%"
-                }
-              },
-              {
-                "selectors": [
-                  "#ipy3s"
-                ],
-                "style": {
-                  "width": "100%",
-                  "min-height": "400px"
-                }
-              },
-              {
-                "selectors": [
-                  "#i3jjm"
-                ],
-                "style": {
-                  "display": "flex",
-                  "gap": "0.5rem",
-                  "align-items": "center"
-                }
-              },
-              {
-                "selectors": [
                   "#inpgvt"
                 ],
                 "style": {
@@ -3733,55 +3301,13 @@
                   "box-shadow": "0 1px 4px rgba(37,99,235,0.10)",
                   "transition": "background 0.2s"
                 }
-              },
-              {
-                "selectors": [
-                  "#iq2nsm"
-                ],
-                "style": {
-                  "display": "inline-flex",
-                  "align-items": "center",
-                  "padding": "6px 14px",
-                  "background": "linear-gradient(90deg, #2563eb 0%, #1e40af 100%)",
-                  "color": "#fff",
-                  "text-decoration": "none",
-                  "border-radius": "4px",
-                  "font-size": "13px",
-                  "font-weight": "600",
-                  "letter-spacing": "0.01em",
-                  "cursor": "pointer",
-                  "border": "none",
-                  "box-shadow": "0 1px 4px rgba(37,99,235,0.10)",
-                  "transition": "background 0.2s"
-                }
-              },
-              {
-                "selectors": [
-                  "#i21qjj"
-                ],
-                "style": {
-                  "display": "inline-flex",
-                  "align-items": "center",
-                  "padding": "6px 14px",
-                  "background": "linear-gradient(90deg, #2563eb 0%, #1e40af 100%)",
-                  "color": "#fff",
-                  "text-decoration": "none",
-                  "border-radius": "4px",
-                  "font-size": "13px",
-                  "font-weight": "600",
-                  "letter-spacing": "0.01em",
-                  "cursor": "pointer",
-                  "border": "none",
-                  "box-shadow": "0 1px 4px rgba(37,99,235,0.10)",
-                  "transition": "background 0.2s"
-                }
               }
             ],
             "assets": [],
             "symbols": [],
             "version": "0.21.13"
           },
-          "lastUpdate": "2026-12-04T11:20:06.445Z"
+          "lastUpdate": "2026-12-07T14:36:38.852Z"
         }
       ],
       "ObjectDiagram": [
@@ -5540,7 +5066,7 @@
       }
     }
   },
-  "exportedAt": "2026-12-07T14:30:15.683Z",
+  "exportedAt": "2026-12-07T14:37:22.580Z",
   "version": "2.0.0",
   "editorVersion": "8.9.4"
 }
