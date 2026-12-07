@@ -36,6 +36,14 @@ ProjectType: Enumeration = Enumeration(
     }
 )
 
+Usertype: Enumeration = Enumeration(
+    name="Usertype",
+    literals={
+            EnumerationLiteral(name="User"),
+			EnumerationLiteral(name="Admin")
+    }
+)
+
 # Classes
 User = Class(name="User")
 Project = Class(name="Project")
@@ -43,17 +51,27 @@ Comment = Class(name="Comment")
 
 # User class attributes and methods
 User_username: Property = Property(name="username", type=StringType, is_optional=True)
-User_email: Property = Property(name="email", type=StringType)
+User_email: Property = Property(name="email", type=StringType, is_id=True)
 User_firstName: Property = Property(name="firstName", type=StringType, is_optional=True)
 User_lastName: Property = Property(name="lastName", type=StringType, is_optional=True)
 User_studentid: Property = Property(name="studentid", type=IntegerType, is_optional=True)
-User.attributes={User_email, User_firstName, User_lastName, User_studentid, User_username}
+User_userType: Property = Property(name="userType", type=Usertype, default_value="User")
+User_m_anonimize: Method = Method(name="anonimize", parameters=[], type=StringType, implementation_type=MethodImplementationType.CODE)
+User_m_anonimize.code = """def anonimize(self):
+    print(self)
+	\"\"\"Add your docstring here.\"\"\"
+    # Add your implementation here
+    self.username=""
+"""
+User.attributes={User_email, User_firstName, User_lastName, User_studentid, User_userType, User_username}
+User.methods={User_m_anonimize}
 
 # Project class attributes and methods
-Project_name: Property = Property(name="name", type=StringType)
+Project_name: Property = Property(name="name", type=StringType, is_id=True)
 Project_description: Property = Property(name="description", type=StringType, is_optional=True)
-Project_status: Property = Property(name="status", type=StringType)
-Project.attributes={Project_description, Project_name, Project_status}
+Project_status: Property = Property(name="status", type=ProjectStatus, default_value="proposed")
+Project_type: Property = Property(name="type", type=ProjectType)
+Project.attributes={Project_description, Project_name, Project_status, Project_type}
 
 # Comment class attributes and methods
 Comment_content: Property = Property(name="content", type=StringType)
@@ -61,15 +79,15 @@ Comment_ispublic: Property = Property(name="ispublic", type=BooleanType)
 Comment.attributes={Comment_content, Comment_ispublic}
 
 # Relationships
-User_Project: BinaryAssociation = BinaryAssociation(
-    name="User_Project",
+developers: BinaryAssociation = BinaryAssociation(
+    name="developers",
     ends={
         Property(name="developer", type=User, multiplicity=Multiplicity(0, 9999)),
         Property(name="project", type=Project, multiplicity=Multiplicity(0, 9999))
     }
 )
-Project_User: BinaryAssociation = BinaryAssociation(
-    name="Project_User",
+managers: BinaryAssociation = BinaryAssociation(
+    name="managers",
     ends={
         Property(name="project_1", type=Project, multiplicity=Multiplicity(0, 9999)),
         Property(name="manager", type=User, multiplicity=Multiplicity(1, 9999))
@@ -93,8 +111,8 @@ Comment_Project: BinaryAssociation = BinaryAssociation(
 # Domain Model
 domain_model = DomainModel(
     name="Class_Diagram",
-    types={User, Project, Comment, ProjectStatus, ProjectType},
-    associations={User_Project, Project_User, Comment_User, Comment_Project},
+    types={User, Project, Comment, ProjectStatus, ProjectType, Usertype},
+    associations={developers, managers, Comment_User, Comment_Project},
     generalizations=set(),
     metadata=None
 )

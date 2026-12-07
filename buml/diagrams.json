@@ -1,12 +1,12 @@
 {
   "project": {
-    "id": "project_1796218473623_l0ktynzum",
+    "id": "project_1796240630490_e6ofpabxl",
     "type": "Project",
     "schemaVersion": 6,
     "name": "swp26_27-GruppeB",
     "description": "",
     "owner": "Pascal Rosemeier",
-    "createdAt": "2026-12-02T13:34:33.623Z",
+    "createdAt": "2026-12-02T19:43:50.491Z",
     "currentDiagramType": "ClassDiagram",
     "currentDiagramIndices": {
       "ClassDiagram": 0,
@@ -31,8 +31,8 @@
             "version": "3.0.0",
             "type": "ClassDiagram",
             "size": {
-              "width": 1280,
-              "height": 940
+              "width": 1249.3333333333335,
+              "height": 1040
             },
             "interactive": {
               "elements": {},
@@ -45,19 +45,22 @@
                 "type": "Class",
                 "owner": null,
                 "bounds": {
-                  "x": -210,
-                  "y": -180,
-                  "width": 160,
-                  "height": 190
+                  "x": -390,
+                  "y": -310,
+                  "width": 230,
+                  "height": 250
                 },
                 "attributes": [
                   "a084669c-e146-44dd-8c63-fa377e9a0a8e",
                   "25854d62-d087-4ced-a1b2-2d41d05c8743",
                   "cdf2e66f-7ab0-4fc9-945d-b3e2974a87c3",
                   "e8fd3c8f-77c5-4a5b-b434-ef0ad4f8b88a",
-                  "8bf62ad9-2c5e-44f6-bc9b-6b7a078d6966"
+                  "8bf62ad9-2c5e-44f6-bc9b-6b7a078d6966",
+                  "6432bce1-1dc4-4b78-8635-b415c3539176"
                 ],
-                "methods": []
+                "methods": [
+                  "4cd14ade-64d8-4a24-b856-fddc4637ba65"
+                ]
               },
               "a084669c-e146-44dd-8c63-fa377e9a0a8e": {
                 "id": "a084669c-e146-44dd-8c63-fa377e9a0a8e",
@@ -65,9 +68,9 @@
                 "type": "ClassAttribute",
                 "owner": "f2bb0980-ba95-41ff-8406-169f0e733b8e",
                 "bounds": {
-                  "x": -209.5,
-                  "y": -139.5,
-                  "width": 159,
+                  "x": -389.5,
+                  "y": -269.5,
+                  "width": 229,
                   "height": 30
                 },
                 "code": "",
@@ -88,9 +91,9 @@
                 "type": "ClassAttribute",
                 "owner": "f2bb0980-ba95-41ff-8406-169f0e733b8e",
                 "bounds": {
-                  "x": -209.5,
-                  "y": -109.5,
-                  "width": 159,
+                  "x": -389.5,
+                  "y": -239.5,
+                  "width": 229,
                   "height": 30
                 },
                 "code": "",
@@ -102,7 +105,7 @@
                 "neuralNetworkId": "",
                 "isOptional": false,
                 "isDerived": false,
-                "isId": false,
+                "isId": true,
                 "isExternalId": false
               },
               "cdf2e66f-7ab0-4fc9-945d-b3e2974a87c3": {
@@ -111,9 +114,9 @@
                 "type": "ClassAttribute",
                 "owner": "f2bb0980-ba95-41ff-8406-169f0e733b8e",
                 "bounds": {
-                  "x": -209.5,
-                  "y": -79.5,
-                  "width": 159,
+                  "x": -389.5,
+                  "y": -209.5,
+                  "width": 229,
                   "height": 30
                 },
                 "code": "",
@@ -134,9 +137,9 @@
                 "type": "ClassAttribute",
                 "owner": "f2bb0980-ba95-41ff-8406-169f0e733b8e",
                 "bounds": {
-                  "x": -209.5,
-                  "y": -49.5,
-                  "width": 159,
+                  "x": -389.5,
+                  "y": -179.5,
+                  "width": 229,
                   "height": 30
                 },
                 "code": "",
@@ -157,9 +160,9 @@
                 "type": "ClassAttribute",
                 "owner": "f2bb0980-ba95-41ff-8406-169f0e733b8e",
                 "bounds": {
-                  "x": -209.5,
-                  "y": -19.5,
-                  "width": 159,
+                  "x": -389.5,
+                  "y": -149.5,
+                  "width": 229,
                   "height": 30
                 },
                 "code": "",
@@ -174,21 +177,69 @@
                 "isId": false,
                 "isExternalId": false
               },
+              "6432bce1-1dc4-4b78-8635-b415c3539176": {
+                "id": "6432bce1-1dc4-4b78-8635-b415c3539176",
+                "name": "userType",
+                "type": "ClassAttribute",
+                "owner": "f2bb0980-ba95-41ff-8406-169f0e733b8e",
+                "bounds": {
+                  "x": -389.5,
+                  "y": -119.5,
+                  "width": 229,
+                  "height": 30
+                },
+                "code": "",
+                "visibility": "public",
+                "attributeType": "Usertype",
+                "implementationType": "none",
+                "stateMachineId": "",
+                "quantumCircuitId": "",
+                "neuralNetworkId": "",
+                "isOptional": false,
+                "isDerived": false,
+                "isId": false,
+                "isExternalId": false,
+                "defaultValue": "User"
+              },
+              "4cd14ade-64d8-4a24-b856-fddc4637ba65": {
+                "id": "4cd14ade-64d8-4a24-b856-fddc4637ba65",
+                "name": "+ anonimize()",
+                "type": "ClassMethod",
+                "owner": "f2bb0980-ba95-41ff-8406-169f0e733b8e",
+                "bounds": {
+                  "x": -389.5,
+                  "y": -89.5,
+                  "width": 229,
+                  "height": 30
+                },
+                "code": "def anonimize(self):\n    print(self)\n\t\"\"\"Add your docstring here.\"\"\"\n    # Add your implementation here\n    self.username=\"\"\n",
+                "visibility": "public",
+                "attributeType": "str",
+                "implementationType": "code",
+                "stateMachineId": "",
+                "quantumCircuitId": "",
+                "neuralNetworkId": "",
+                "isOptional": false,
+                "isDerived": false,
+                "isId": false,
+                "isExternalId": false
+              },
               "f24211a7-b4ba-4e6a-a3f5-a8ff424a09cb": {
                 "id": "f24211a7-b4ba-4e6a-a3f5-a8ff424a09cb",
                 "name": "Project",
                 "type": "Class",
                 "owner": null,
                 "bounds": {
-                  "x": 170,
-                  "y": -180,
-                  "width": 160,
-                  "height": 130
+                  "x": 20,
+                  "y": -330,
+                  "width": 260,
+                  "height": 160
                 },
                 "attributes": [
                   "a38de14e-60ab-4d56-9d3e-485223b7ce9e",
                   "8a377fb8-8080-4666-ba5f-bf9853a16ab5",
-                  "d0927d44-3691-4462-b527-9c84aa97c3e1"
+                  "d0927d44-3691-4462-b527-9c84aa97c3e1",
+                  "f6094407-b8d7-4dd6-aed7-0f0116ba4a00"
                 ],
                 "methods": []
               },
@@ -198,9 +249,9 @@
                 "type": "ClassAttribute",
                 "owner": "f24211a7-b4ba-4e6a-a3f5-a8ff424a09cb",
                 "bounds": {
-                  "x": 170.5,
-                  "y": -139.5,
-                  "width": 159,
+                  "x": 20.5,
+                  "y": -289.5,
+                  "width": 259,
                   "height": 30
                 },
                 "code": "",
@@ -212,7 +263,7 @@
                 "neuralNetworkId": "",
                 "isOptional": false,
                 "isDerived": false,
-                "isId": false,
+                "isId": true,
                 "isExternalId": false
               },
               "8a377fb8-8080-4666-ba5f-bf9853a16ab5": {
@@ -221,9 +272,9 @@
                 "type": "ClassAttribute",
                 "owner": "f24211a7-b4ba-4e6a-a3f5-a8ff424a09cb",
                 "bounds": {
-                  "x": 170.5,
-                  "y": -109.5,
-                  "width": 159,
+                  "x": 20.5,
+                  "y": -259.5,
+                  "width": 259,
                   "height": 30
                 },
                 "code": "",
@@ -244,14 +295,38 @@
                 "type": "ClassAttribute",
                 "owner": "f24211a7-b4ba-4e6a-a3f5-a8ff424a09cb",
                 "bounds": {
-                  "x": 170.5,
-                  "y": -79.5,
-                  "width": 159,
+                  "x": 20.5,
+                  "y": -229.5,
+                  "width": 259,
                   "height": 30
                 },
                 "code": "",
                 "visibility": "public",
-                "attributeType": "str",
+                "attributeType": "ProjectStatus",
+                "implementationType": "none",
+                "stateMachineId": "",
+                "quantumCircuitId": "",
+                "neuralNetworkId": "",
+                "isOptional": false,
+                "isDerived": false,
+                "isId": false,
+                "isExternalId": false,
+                "defaultValue": "proposed"
+              },
+              "f6094407-b8d7-4dd6-aed7-0f0116ba4a00": {
+                "id": "f6094407-b8d7-4dd6-aed7-0f0116ba4a00",
+                "name": "type",
+                "type": "ClassAttribute",
+                "owner": "f24211a7-b4ba-4e6a-a3f5-a8ff424a09cb",
+                "bounds": {
+                  "x": 20.5,
+                  "y": -199.5,
+                  "width": 259,
+                  "height": 30
+                },
+                "code": "",
+                "visibility": "public",
+                "attributeType": "ProjectType",
                 "implementationType": "none",
                 "stateMachineId": "",
                 "quantumCircuitId": "",
@@ -267,8 +342,8 @@
                 "type": "Class",
                 "owner": null,
                 "bounds": {
-                  "x": -180,
-                  "y": -450,
+                  "x": -350,
+                  "y": -490,
                   "width": 160,
                   "height": 100
                 },
@@ -284,8 +359,8 @@
                 "type": "ClassAttribute",
                 "owner": "d7cc47fd-6ac4-49ea-aba5-e7e8b103cd3e",
                 "bounds": {
-                  "x": -179.5,
-                  "y": -409.5,
+                  "x": -349.5,
+                  "y": -449.5,
                   "width": 159,
                   "height": 30
                 },
@@ -307,8 +382,8 @@
                 "type": "ClassAttribute",
                 "owner": "d7cc47fd-6ac4-49ea-aba5-e7e8b103cd3e",
                 "bounds": {
-                  "x": -179.5,
-                  "y": -379.5,
+                  "x": -349.5,
+                  "y": -419.5,
                   "width": 159,
                   "height": 30
                 },
@@ -330,8 +405,8 @@
                 "type": "Enumeration",
                 "owner": null,
                 "bounds": {
-                  "x": 460,
-                  "y": -220,
+                  "x": -150,
+                  "y": 60,
                   "width": 160,
                   "height": 170
                 },
@@ -349,8 +424,8 @@
                 "type": "ClassAttribute",
                 "owner": "f53c61cc-ac73-4600-a539-50c1269ee0eb",
                 "bounds": {
-                  "x": 460.5,
-                  "y": -169.5,
+                  "x": -149.5,
+                  "y": 110.5,
                   "width": 159,
                   "height": 30
                 },
@@ -372,8 +447,8 @@
                 "type": "ClassAttribute",
                 "owner": "f53c61cc-ac73-4600-a539-50c1269ee0eb",
                 "bounds": {
-                  "x": 460.5,
-                  "y": -139.5,
+                  "x": -149.5,
+                  "y": 140.5,
                   "width": 159,
                   "height": 30
                 },
@@ -395,8 +470,8 @@
                 "type": "ClassAttribute",
                 "owner": "f53c61cc-ac73-4600-a539-50c1269ee0eb",
                 "bounds": {
-                  "x": 460.5,
-                  "y": -109.5,
+                  "x": -149.5,
+                  "y": 170.5,
                   "width": 159,
                   "height": 30
                 },
@@ -418,8 +493,8 @@
                 "type": "ClassAttribute",
                 "owner": "f53c61cc-ac73-4600-a539-50c1269ee0eb",
                 "bounds": {
-                  "x": 460.5,
-                  "y": -79.5,
+                  "x": -149.5,
+                  "y": 200.5,
                   "width": 159,
                   "height": 30
                 },
@@ -441,8 +516,8 @@
                 "type": "Enumeration",
                 "owner": null,
                 "bounds": {
-                  "x": 260,
-                  "y": 100,
+                  "x": 80,
+                  "y": 60,
                   "width": 210,
                   "height": 230
                 },
@@ -462,8 +537,8 @@
                 "type": "ClassAttribute",
                 "owner": "c8b7c6e7-9042-4514-8fef-9ef8b3b6957f",
                 "bounds": {
-                  "x": 260.5,
-                  "y": 150.5,
+                  "x": 80.5,
+                  "y": 110.5,
                   "width": 209,
                   "height": 30
                 },
@@ -485,8 +560,8 @@
                 "type": "ClassAttribute",
                 "owner": "c8b7c6e7-9042-4514-8fef-9ef8b3b6957f",
                 "bounds": {
-                  "x": 260.5,
-                  "y": 180.5,
+                  "x": 80.5,
+                  "y": 140.5,
                   "width": 209,
                   "height": 30
                 },
@@ -508,8 +583,8 @@
                 "type": "ClassAttribute",
                 "owner": "c8b7c6e7-9042-4514-8fef-9ef8b3b6957f",
                 "bounds": {
-                  "x": 260.5,
-                  "y": 210.5,
+                  "x": 80.5,
+                  "y": 170.5,
                   "width": 209,
                   "height": 30
                 },
@@ -531,8 +606,8 @@
                 "type": "ClassAttribute",
                 "owner": "c8b7c6e7-9042-4514-8fef-9ef8b3b6957f",
                 "bounds": {
-                  "x": 260.5,
-                  "y": 240.5,
+                  "x": 80.5,
+                  "y": 200.5,
                   "width": 209,
                   "height": 30
                 },
@@ -554,8 +629,8 @@
                 "type": "ClassAttribute",
                 "owner": "c8b7c6e7-9042-4514-8fef-9ef8b3b6957f",
                 "bounds": {
-                  "x": 260.5,
-                  "y": 270.5,
+                  "x": 80.5,
+                  "y": 230.5,
                   "width": 209,
                   "height": 30
                 },
@@ -577,8 +652,8 @@
                 "type": "ClassAttribute",
                 "owner": "c8b7c6e7-9042-4514-8fef-9ef8b3b6957f",
                 "bounds": {
-                  "x": 260.5,
-                  "y": 300.5,
+                  "x": 80.5,
+                  "y": 260.5,
                   "width": 209,
                   "height": 30
                 },
@@ -593,19 +668,96 @@
                 "isDerived": false,
                 "isId": false,
                 "isExternalId": false
+              },
+              "80f5e63d-48b9-4ca1-af1a-5ffe4034ce6e": {
+                "id": "80f5e63d-48b9-4ca1-af1a-5ffe4034ce6e",
+                "name": "Usertype",
+                "type": "Enumeration",
+                "owner": null,
+                "bounds": {
+                  "x": -330,
+                  "y": 60,
+                  "width": 160,
+                  "height": 110
+                },
+                "attributes": [
+                  "38164c57-dfba-4577-a703-854fe52743b8",
+                  "76463c57-4dc8-4158-8bdb-d71605bca8aa"
+                ],
+                "methods": []
+              },
+              "38164c57-dfba-4577-a703-854fe52743b8": {
+                "id": "38164c57-dfba-4577-a703-854fe52743b8",
+                "name": "User",
+                "type": "ClassAttribute",
+                "owner": "80f5e63d-48b9-4ca1-af1a-5ffe4034ce6e",
+                "bounds": {
+                  "x": -329.5,
+                  "y": 110.5,
+                  "width": 159,
+                  "height": 30
+                },
+                "code": "",
+                "visibility": "public",
+                "attributeType": "str",
+                "implementationType": "none",
+                "stateMachineId": "",
+                "quantumCircuitId": "",
+                "neuralNetworkId": "",
+                "isOptional": false,
+                "isDerived": false,
+                "isId": false,
+                "isExternalId": false
+              },
+              "76463c57-4dc8-4158-8bdb-d71605bca8aa": {
+                "id": "76463c57-4dc8-4158-8bdb-d71605bca8aa",
+                "name": "Admin",
+                "type": "ClassAttribute",
+                "owner": "80f5e63d-48b9-4ca1-af1a-5ffe4034ce6e",
+                "bounds": {
+                  "x": -329.5,
+                  "y": 140.5,
+                  "width": 159,
+                  "height": 30
+                },
+                "code": "",
+                "visibility": "public",
+                "attributeType": "str",
+                "implementationType": "none",
+                "stateMachineId": "",
+                "quantumCircuitId": "",
+                "neuralNetworkId": "",
+                "isOptional": false,
+                "isDerived": false,
+                "isId": false,
+                "isExternalId": false
+              },
+              "8452413b-7096-4494-b7eb-fcbca81a5232": {
+                "id": "8452413b-7096-4494-b7eb-fcbca81a5232",
+                "name": "",
+                "type": "ClassOCLConstraint",
+                "owner": null,
+                "bounds": {
+                  "x": -604.6666666666667,
+                  "y": -500,
+                  "width": 160,
+                  "height": 100
+                },
+                "description": "that can't be an email",
+                "constraint": "context User inv: self.email.isMatch(\"[^@]+@[^@]+\")"
               }
             },
             "relationships": {
               "d3aff414-50ae-47c4-8ba0-f48a9b1b6f95": {
                 "id": "d3aff414-50ae-47c4-8ba0-f48a9b1b6f95",
-                "name": "",
+                "name": "developers",
                 "type": "ClassBidirectional",
                 "owner": null,
                 "bounds": {
-                  "x": -50,
-                  "y": -125,
-                  "width": 220,
-                  "height": 49
+                  "x": -160,
+                  "y": -250,
+                  "width": 180,
+                  "height": 53.5
                 },
                 "path": [
                   {
@@ -613,7 +765,7 @@
                     "y": 10
                   },
                   {
-                    "x": 220,
+                    "x": 180,
                     "y": 10
                   }
                 ],
@@ -635,35 +787,27 @@
               },
               "de68535f-4b8d-40a8-a0f8-43cb3c802584": {
                 "id": "de68535f-4b8d-40a8-a0f8-43cb3c802584",
-                "name": "",
+                "name": "managers",
                 "type": "ClassBidirectional",
                 "owner": null,
                 "bounds": {
-                  "x": -50,
-                  "y": -50,
-                  "width": 271.2265625,
-                  "height": 51.5
+                  "x": -160,
+                  "y": -170,
+                  "width": 256.2166666984558,
+                  "height": 91
                 },
                 "path": [
                   {
-                    "x": 260,
+                    "x": 245,
                     "y": 0
                   },
                   {
-                    "x": 260,
-                    "y": 40
-                  },
-                  {
-                    "x": 110,
-                    "y": 40
-                  },
-                  {
-                    "x": 110,
-                    "y": 12.5
+                    "x": 245,
+                    "y": 47.5
                   },
                   {
                     "x": 0,
-                    "y": 12.5
+                    "y": 47.5
                   }
                 ],
                 "source": {
@@ -688,10 +832,10 @@
                 "type": "ClassBidirectional",
                 "owner": null,
                 "bounds": {
-                  "x": -120,
-                  "y": -350,
-                  "width": 18.8984375,
-                  "height": 180
+                  "x": -275,
+                  "y": -390,
+                  "width": 18.899999618530273,
+                  "height": 94.5
                 },
                 "path": [
                   {
@@ -700,7 +844,7 @@
                   },
                   {
                     "x": 5,
-                    "y": 170
+                    "y": 80
                   }
                 ],
                 "source": {
@@ -725,10 +869,10 @@
                 "type": "ClassBidirectional",
                 "owner": null,
                 "bounds": {
-                  "x": -20,
-                  "y": -385,
-                  "width": 243.8984375,
-                  "height": 215
+                  "x": -190,
+                  "y": -425,
+                  "width": 288.8999996185303,
+                  "height": 109.5
                 },
                 "path": [
                   {
@@ -736,12 +880,12 @@
                     "y": 10
                   },
                   {
-                    "x": 230,
+                    "x": 275,
                     "y": 10
                   },
                   {
-                    "x": 230,
-                    "y": 205
+                    "x": 275,
+                    "y": 95
                   }
                 ],
                 "source": {
@@ -760,53 +904,16 @@
                 },
                 "isManuallyLayouted": false
               },
-              "55463e4f-2160-454f-9af6-962e64b607a3": {
-                "id": "55463e4f-2160-454f-9af6-962e64b607a3",
+              "41657c95-95a1-42e9-8b96-251862deac6e": {
+                "id": "41657c95-95a1-42e9-8b96-251862deac6e",
                 "name": "",
-                "type": "ClassBidirectional",
+                "type": "ClassOCLLink",
                 "owner": null,
                 "bounds": {
-                  "x": 330,
-                  "y": -125,
-                  "width": 130,
-                  "height": 49
-                },
-                "path": [
-                  {
-                    "x": 0,
-                    "y": 10
-                  },
-                  {
-                    "x": 130,
-                    "y": 10
-                  }
-                ],
-                "source": {
-                  "direction": "Right",
-                  "element": "f24211a7-b4ba-4e6a-a3f5-a8ff424a09cb",
-                  "multiplicity": "*",
-                  "role": "",
-                  "navigable": false
-                },
-                "target": {
-                  "direction": "Left",
-                  "element": "f53c61cc-ac73-4600-a539-50c1269ee0eb",
-                  "multiplicity": "1",
-                  "role": "",
-                  "navigable": true
-                },
-                "isManuallyLayouted": false
-              },
-              "10d133bf-7ed0-4cc2-8b39-ee1f4bcb8504": {
-                "id": "10d133bf-7ed0-4cc2-8b39-ee1f4bcb8504",
-                "name": "",
-                "type": "ClassBidirectional",
-                "owner": null,
-                "bounds": {
-                  "x": 290,
-                  "y": -50,
-                  "width": 18.8984375,
-                  "height": 150
+                  "x": -529.6666666666667,
+                  "y": -400,
+                  "width": 139.66666666666674,
+                  "height": 173.5
                 },
                 "path": [
                   {
@@ -815,20 +922,24 @@
                   },
                   {
                     "x": 5,
-                    "y": 150
+                    "y": 152.5
+                  },
+                  {
+                    "x": 139.66666666666674,
+                    "y": 152.5
                   }
                 ],
                 "source": {
-                  "direction": "Bottomright",
-                  "element": "f24211a7-b4ba-4e6a-a3f5-a8ff424a09cb",
-                  "multiplicity": "*",
+                  "direction": "Down",
+                  "element": "8452413b-7096-4494-b7eb-fcbca81a5232",
+                  "multiplicity": "",
                   "role": "",
-                  "navigable": false
+                  "navigable": true
                 },
                 "target": {
-                  "direction": "Topleft",
-                  "element": "c8b7c6e7-9042-4514-8fef-9ef8b3b6957f",
-                  "multiplicity": "1",
+                  "direction": "Upleft",
+                  "element": "f2bb0980-ba95-41ff-8406-169f0e733b8e",
+                  "multiplicity": "",
                   "role": "",
                   "navigable": true
                 },
@@ -837,7 +948,7 @@
             },
             "assessments": {}
           },
-          "lastUpdate": "2026-12-02T14:00:18.948Z"
+          "lastUpdate": "2026-12-07T14:30:15.678Z"
         }
       ],
       "GUINoCodeDiagram": [
@@ -979,17 +1090,77 @@
                                   ]
                                 },
                                 {
+                                  "type": "action-button",
+                                  "content": "change stuff",
+                                  "style": "",
+                                  "classes": [
+                                    "action-button-component"
+                                  ],
+                                  "attributes": {
+                                    "type": "button",
+                                    "id": "iq2nsm",
+                                    "data-action-type": "update",
+                                    "data-confirmation": "false",
+                                    "data-confirmation-message": "Are you sure?",
+                                    "button-label": "change stuff",
+                                    "data-entity-class": "f2bb0980-ba95-41ff-8406-169f0e733b8e",
+                                    "data-instance-source": "table-user-0"
+                                  },
+                                  "button-label": "change stuff",
+                                  "action-type": "update",
+                                  "components": [
+                                    {
+                                      "type": "textnode",
+                                      "content": "change stuff"
+                                    }
+                                  ],
+                                  "entity-class": "f2bb0980-ba95-41ff-8406-169f0e733b8e",
+                                  "instance-source": "table-user-0"
+                                },
+                                {
+                                  "type": "action-button",
+                                  "style": "",
+                                  "classes": [
+                                    "action-button-component"
+                                  ],
+                                  "attributes": {
+                                    "type": "button",
+                                    "id": "i21qjj",
+                                    "data-action-type": "run-method",
+                                    "data-confirmation": "true",
+                                    "data-confirmation-message": "Are you sure?",
+                                    "button-label": "Button",
+                                    "data-method-class": "f2bb0980-ba95-41ff-8406-169f0e733b8e",
+                                    "data-method-name": "4cd14ade-64d8-4a24-b856-fddc4637ba65",
+                                    "data-instance-source": "table-user-0"
+                                  },
+                                  "action-type": "run-method",
+                                  "confirmation-required": true,
+                                  "components": [
+                                    {
+                                      "type": "textnode",
+                                      "content": "Button"
+                                    }
+                                  ],
+                                  "method-class": "f2bb0980-ba95-41ff-8406-169f0e733b8e",
+                                  "method": "4cd14ade-64d8-4a24-b856-fddc4637ba65",
+                                  "instance-source": "table-user-0"
+                                },
+                                {
                                   "type": "table",
                                   "style": "",
+                                  "classes": [
+                                    "has-data-binding"
+                                  ],
                                   "attributes": {
                                     "chart-color": "#2c3e50",
                                     "chart-title": "User List",
                                     "data-source": "f2bb0980-ba95-41ff-8406-169f0e733b8e",
-                                    "show-header": "true",
+                                    "show-header": true,
                                     "striped-rows": "false",
-                                    "show-pagination": "true",
+                                    "show-pagination": true,
                                     "rows-per-page": "5",
-                                    "action-buttons": "true",
+                                    "action-buttons": true,
                                     "columns": [
                                       {
                                         "field": "username",
@@ -1051,10 +1222,10 @@
                                   },
                                   "chart-title": "User List",
                                   "data-source": "f2bb0980-ba95-41ff-8406-169f0e733b8e",
-                                  "show-header": "true",
+                                  "show-header": true,
                                   "striped-rows": "false",
-                                  "show-pagination": "true",
-                                  "action-buttons": "true",
+                                  "show-pagination": true,
+                                  "action-buttons": true,
                                   "rows-per-page": "5",
                                   "filter": "",
                                   "columns": [
@@ -1170,7 +1341,8 @@
                   }
                 ],
                 "id": "page-user-0",
-                "route_path": "/user"
+                "route_path": "/user",
+                "besserBaseSnapshot": "{\"components\":[{\"attributes\":{\"id\":\"iz2x6\"},\"components\":[{\"tagName\":\"nav\",\"attributes\":{\"id\":\"ikkx2\"},\"components\":[{\"tagName\":\"h2\",\"type\":\"text\",\"attributes\":{\"id\":\"idi22\"},\"components\":[{\"type\":\"textnode\",\"content\":\"BESSER\"}]},{\"attributes\":{\"id\":\"ismzy\"},\"components\":[{\"type\":\"link\",\"attributes\":{\"href\":\"/user\",\"id\":\"isbm1\"},\"components\":[{\"type\":\"textnode\",\"content\":\"User\"}]},{\"type\":\"link\",\"attributes\":{\"href\":\"/project\",\"id\":\"idu0l\"},\"components\":[{\"type\":\"textnode\",\"content\":\"Project\"}]},{\"type\":\"link\",\"attributes\":{\"href\":\"/comment\",\"id\":\"ix9tv\"},\"components\":[{\"type\":\"textnode\",\"content\":\"Comment\"}]}]},{\"type\":\"text\",\"attributes\":{\"id\":\"i94ip\"},\"components\":[{\"type\":\"textnode\",\"content\":\"\u00a9 2026 BESSER. All rights reserved.\"}]}]},{\"tagName\":\"main\",\"attributes\":{\"id\":\"iujfe\"},\"components\":[{\"tagName\":\"h1\",\"type\":\"text\",\"attributes\":{\"id\":\"iymrb\"},\"components\":[{\"type\":\"textnode\",\"content\":\"User\"}]},{\"tagName\":\"p\",\"type\":\"text\",\"attributes\":{\"id\":\"iyx0j\"},\"components\":[{\"type\":\"textnode\",\"content\":\"Manage User data\"}]},{\"type\":\"action-button\",\"content\":\"change stuff\",\"style\":\"\",\"classes\":[\"action-button-component\"],\"attributes\":{\"type\":\"button\",\"id\":\"iq2nsm\",\"data-action-type\":\"update\",\"data-confirmation\":\"false\",\"data-confirmation-message\":\"Are you sure?\",\"button-label\":\"change stuff\",\"data-entity-class\":\"f2bb0980-ba95-41ff-8406-169f0e733b8e\",\"data-instance-source\":\"table-user-0\"},\"button-label\":\"change stuff\",\"action-type\":\"update\",\"components\":[{\"type\":\"textnode\",\"content\":\"change stuff\"}],\"entity-class\":\"f2bb0980-ba95-41ff-8406-169f0e733b8e\",\"instance-source\":\"table-user-0\"},{\"type\":\"action-button\",\"style\":\"\",\"classes\":[\"action-button-component\"],\"attributes\":{\"type\":\"button\",\"id\":\"i21qjj\",\"data-action-type\":\"run-method\",\"data-confirmation\":\"true\",\"data-confirmation-message\":\"Are you sure?\",\"button-label\":\"Button\",\"data-method-class\":\"f2bb0980-ba95-41ff-8406-169f0e733b8e\",\"data-method-name\":\"4cd14ade-64d8-4a24-b856-fddc4637ba65\",\"data-instance-source\":\"table-user-0\"},\"action-type\":\"run-method\",\"confirmation-required\":true,\"components\":[{\"type\":\"textnode\",\"content\":\"Button\"}],\"method-class\":\"f2bb0980-ba95-41ff-8406-169f0e733b8e\",\"method\":\"4cd14ade-64d8-4a24-b856-fddc4637ba65\",\"instance-source\":\"table-user-0\"},{\"type\":\"table\",\"style\":\"\",\"classes\":[\"has-data-binding\"],\"attributes\":{\"chart-color\":\"#2c3e50\",\"chart-title\":\"User List\",\"data-source\":\"f2bb0980-ba95-41ff-8406-169f0e733b8e\",\"show-header\":true,\"striped-rows\":\"false\",\"show-pagination\":true,\"rows-per-page\":\"5\",\"action-buttons\":true,\"columns\":[{\"field\":\"username\",\"label\":\"Username\",\"columnType\":\"field\",\"_expanded\":false},{\"field\":\"email\",\"label\":\"Email\",\"columnType\":\"field\",\"_expanded\":false},{\"field\":\"firstName\",\"label\":\"FirstName\",\"columnType\":\"field\",\"_expanded\":false},{\"field\":\"lastName\",\"label\":\"LastName\",\"columnType\":\"field\",\"_expanded\":false},{\"field\":\"studentid\",\"label\":\"Studentid\",\"columnType\":\"field\",\"_expanded\":false},{\"field\":\"Project\",\"label\":\"Project\",\"columnType\":\"lookup\",\"lookupEntity\":\"f24211a7-b4ba-4e6a-a3f5-a8ff424a09cb\",\"lookupField\":\"name\",\"_expanded\":false},{\"field\":\"Project\",\"label\":\"Project\",\"columnType\":\"lookup\",\"lookupEntity\":\"f24211a7-b4ba-4e6a-a3f5-a8ff424a09cb\",\"lookupField\":\"name\",\"_expanded\":false},{\"field\":\"Comment\",\"label\":\"Comment\",\"columnType\":\"lookup\",\"lookupEntity\":\"d7cc47fd-6ac4-49ea-aba5-e7e8b103cd3e\",\"lookupField\":\"content\",\"_expanded\":false}],\"id\":\"table-user-0\",\"filter\":\"\"},\"chart-title\":\"User List\",\"data-source\":\"f2bb0980-ba95-41ff-8406-169f0e733b8e\",\"show-header\":true,\"striped-rows\":\"false\",\"show-pagination\":true,\"action-buttons\":true,\"rows-per-page\":\"5\",\"filter\":\"\",\"columns\":[{\"field\":\"username\",\"label\":\"Username\",\"columnType\":\"field\",\"_expanded\":false},{\"field\":\"email\",\"label\":\"Email\",\"columnType\":\"field\",\"_expanded\":false},{\"field\":\"firstName\",\"label\":\"FirstName\",\"columnType\":\"field\",\"_expanded\":false},{\"field\":\"lastName\",\"label\":\"LastName\",\"columnType\":\"field\",\"_expanded\":false},{\"field\":\"studentid\",\"label\":\"Studentid\",\"columnType\":\"field\",\"_expanded\":false},{\"field\":\"Project\",\"label\":\"Project\",\"columnType\":\"lookup\",\"lookupEntity\":\"f24211a7-b4ba-4e6a-a3f5-a8ff424a09cb\",\"lookupField\":\"name\",\"_expanded\":false},{\"field\":\"Project\",\"label\":\"Project\",\"columnType\":\"lookup\",\"lookupEntity\":\"f24211a7-b4ba-4e6a-a3f5-a8ff424a09cb\",\"lookupField\":\"name\",\"_expanded\":false},{\"field\":\"Comment\",\"label\":\"Comment\",\"columnType\":\"lookup\",\"lookupEntity\":\"d7cc47fd-6ac4-49ea-aba5-e7e8b103cd3e\",\"lookupField\":\"content\",\"_expanded\":false}],\"components\":[{\"type\":\"tbody\",\"draggable\":[\"table\"],\"droppable\":[\"tr\"],\"components\":[{\"type\":\"row\",\"draggable\":[\"thead\",\"tbody\",\"tfoot\"],\"droppable\":[\"th\",\"td\"],\"classes\":[\"row\"],\"components\":[{\"type\":\"cell\",\"draggable\":[\"tr\"],\"classes\":[\"cell\"]}]}]}],\"chart-color\":\"#2c3e50\"}]}]}],\"css\":[{\"selectors\":[\"#iz2x6\"],\"style\":{\"display\":\"flex\",\"height\":\"100vh\",\"font-family\":\"Arial, sans-serif\"}},{\"selectors\":[\"#ikkx2\"],\"style\":{\"width\":\"250px\",\"background\":\"linear-gradient(135deg, #4b3c82 0%, #5a3d91 100%)\",\"color\":\"white\",\"padding\":\"20px\",\"overflow-y\":\"auto\",\"display\":\"flex\",\"flex-direction\":\"column\"}},{\"selectors\":[\"#idi22\"],\"style\":{\"margin-top\":\"0\",\"font-size\":\"24px\",\"margin-bottom\":\"30px\",\"font-weight\":\"bold\"}},{\"selectors\":[\"#ismzy\"],\"style\":{\"display\":\"flex\",\"flex-direction\":\"column\",\"flex\":\"1\"}},{\"selectors\":[\"#isbm1\"],\"style\":{\"color\":\"white\",\"text-decoration\":\"none\",\"padding\":\"10px 15px\",\"display\":\"block\",\"background\":\"rgba(255,255,255,0.2)\",\"border-radius\":\"4px\",\"margin-bottom\":\"5px\"}},{\"selectors\":[\"#idu0l\"],\"style\":{\"color\":\"white\",\"text-decoration\":\"none\",\"padding\":\"10px 15px\",\"display\":\"block\",\"background\":\"transparent\",\"border-radius\":\"4px\",\"margin-bottom\":\"5px\"}},{\"selectors\":[\"#ix9tv\"],\"style\":{\"color\":\"white\",\"text-decoration\":\"none\",\"padding\":\"10px 15px\",\"display\":\"block\",\"background\":\"transparent\",\"border-radius\":\"4px\",\"margin-bottom\":\"5px\"}},{\"selectors\":[\"#i94ip\"],\"style\":{\"margin-top\":\"auto\",\"padding-top\":\"20px\",\"border-top\":\"1px solid rgba(255,255,255,0.2)\",\"font-size\":\"11px\",\"opacity\":\"0.8\",\"text-align\":\"center\"}},{\"selectors\":[\"#iujfe\"],\"style\":{\"flex\":\"1\",\"padding\":\"40px\",\"overflow-y\":\"auto\",\"background\":\"#f5f5f5\"}},{\"selectors\":[\"#iymrb\"],\"style\":{\"margin-top\":\"0\",\"color\":\"#333\",\"font-size\":\"32px\",\"margin-bottom\":\"10px\"}},{\"selectors\":[\"#iyx0j\"],\"style\":{\"color\":\"#666\",\"margin-bottom\":\"30px\"}},{\"selectors\":[\"#iq2nsm\"],\"style\":{\"display\":\"inline-flex\",\"align-items\":\"center\",\"padding\":\"6px 14px\",\"background\":\"linear-gradient(90deg, #2563eb 0%, #1e40af 100%)\",\"color\":\"#fff\",\"text-decoration\":\"none\",\"border-radius\":\"4px\",\"font-size\":\"13px\",\"font-weight\":\"600\",\"letter-spacing\":\"0.01em\",\"cursor\":\"pointer\",\"border\":\"none\",\"box-shadow\":\"0 1px 4px rgba(37,99,235,0.10)\",\"transition\":\"background 0.2s\"}},{\"selectors\":[\"#i21qjj\"],\"style\":{\"display\":\"inline-flex\",\"align-items\":\"center\",\"padding\":\"6px 14px\",\"background\":\"linear-gradient(90deg, #2563eb 0%, #1e40af 100%)\",\"color\":\"#fff\",\"text-decoration\":\"none\",\"border-radius\":\"4px\",\"font-size\":\"13px\",\"font-weight\":\"600\",\"letter-spacing\":\"0.01em\",\"cursor\":\"pointer\",\"border\":\"none\",\"box-shadow\":\"0 1px 4px rgba(37,99,235,0.10)\",\"transition\":\"background 0.2s\"}},{\"selectors\":[\"#table-user-0\"],\"style\":{\"width\":\"100%\",\"min-height\":\"400px\"}}]}"
               },
               {
                 "name": "Project",
@@ -1307,6 +1479,9 @@
                                 {
                                   "type": "table",
                                   "style": "",
+                                  "classes": [
+                                    "has-data-binding"
+                                  ],
                                   "attributes": {
                                     "chart-color": "#2c3e50",
                                     "chart-title": "Project List",
@@ -1377,7 +1552,9 @@
                                       }
                                     ],
                                     "id": "table-project-1",
-                                    "filter": ""
+                                    "filter": "",
+                                    "label-field": "name",
+                                    "value-field": "name"
                                   },
                                   "chart-title": "Project List",
                                   "data-source": "f24211a7-b4ba-4e6a-a3f5-a8ff424a09cb",
@@ -1486,7 +1663,9 @@
                                       ]
                                     }
                                   ],
-                                  "chart-color": "#2c3e50"
+                                  "chart-color": "#2c3e50",
+                                  "label-field": "name",
+                                  "value-field": "name"
                                 }
                               ]
                             }
@@ -1543,7 +1722,7 @@
                                   "components": [
                                     {
                                       "type": "textnode",
-                                      "content": "BESSER"
+                                      "content": "SCHLECHTER"
                                     }
                                   ]
                                 },
@@ -1610,14 +1789,14 @@
                             {
                               "tagName": "main",
                               "attributes": {
-                                "id": "i7ngt"
+                                "id": "i7ngt-2"
                               },
                               "components": [
                                 {
                                   "tagName": "h1",
                                   "type": "text",
                                   "attributes": {
-                                    "id": "iaegd"
+                                    "id": "iaegd-2"
                                   },
                                   "components": [
                                     {
@@ -1630,7 +1809,7 @@
                                   "tagName": "p",
                                   "type": "text",
                                   "attributes": {
-                                    "id": "igr3o"
+                                    "id": "igr3o-2"
                                   },
                                   "components": [
                                     {
@@ -1684,7 +1863,7 @@
                                         "_expanded": false
                                       }
                                     ],
-                                    "id": "table-comment-2",
+                                    "id": "table-comment-2-2",
                                     "filter": ""
                                   },
                                   "chart-title": "Comment List",
@@ -1764,7 +1943,9 @@
                                       ]
                                     }
                                   ],
-                                  "chart-color": "#2c3e50"
+                                  "chart-color": "#2c3e50",
+                                  "label-field": "",
+                                  "value-field": ""
                                 }
                               ]
                             }
@@ -1783,6 +1964,540 @@
                 ],
                 "id": "page-comment-2",
                 "route_path": "/comment"
+              },
+              {
+                "name": "Comments",
+                "frames": [
+                  {
+                    "component": {
+                      "type": "wrapper",
+                      "stylable": [
+                        "background",
+                        "background-color",
+                        "background-image",
+                        "background-repeat",
+                        "background-attachment",
+                        "background-position",
+                        "background-size"
+                      ],
+                      "attributes": {
+                        "id": "isvvb"
+                      },
+                      "components": [
+                        {
+                          "name": "Row",
+                          "droppable": ".gjs-cell",
+                          "resizable": {
+                            "tl": 0,
+                            "tc": 0,
+                            "tr": 0,
+                            "cl": 0,
+                            "cr": 0,
+                            "bl": 0,
+                            "br": 0,
+                            "minDim": 1
+                          },
+                          "classes": [
+                            {
+                              "name": "gjs-row",
+                              "private": 1
+                            }
+                          ],
+                          "attributes": {
+                            "id": "ih0zc"
+                          },
+                          "components": [
+                            {
+                              "name": "Cell",
+                              "draggable": ".gjs-row",
+                              "resizable": {
+                                "tl": 0,
+                                "tc": 0,
+                                "tr": 0,
+                                "cl": 0,
+                                "cr": 1,
+                                "bl": 0,
+                                "br": 0,
+                                "minDim": 1,
+                                "bc": 0,
+                                "currentUnit": 1,
+                                "step": 0.2
+                              },
+                              "classes": [
+                                {
+                                  "name": "gjs-cell",
+                                  "private": 1
+                                }
+                              ],
+                              "attributes": {
+                                "id": "io0pn"
+                              },
+                              "components": [
+                                {
+                                  "tagName": "nav",
+                                  "classes": [
+                                    "ds-nav"
+                                  ],
+                                  "components": [
+                                    {
+                                      "tagName": "strong",
+                                      "type": "text",
+                                      "components": [
+                                        {
+                                          "type": "textnode",
+                                          "content": "Your App"
+                                        }
+                                      ]
+                                    },
+                                    {
+                                      "attributes": {
+                                        "id": "i3jjm"
+                                      },
+                                      "components": [
+                                        {
+                                          "type": "link",
+                                          "classes": [
+                                            "ds-btn"
+                                          ],
+                                          "attributes": {
+                                            "href": "#"
+                                          },
+                                          "components": [
+                                            {
+                                              "type": "textnode",
+                                              "content": "Home"
+                                            }
+                                          ]
+                                        },
+                                        {
+                                          "type": "link",
+                                          "classes": [
+                                            "ds-btn"
+                                          ],
+                                          "attributes": {
+                                            "href": "#"
+                                          },
+                                          "components": [
+                                            {
+                                              "type": "textnode",
+                                              "content": "About"
+                                            }
+                                          ]
+                                        },
+                                        {
+                                          "type": "link",
+                                          "classes": [
+                                            "ds-btn",
+                                            "ds-btn-primary"
+                                          ],
+                                          "attributes": {
+                                            "href": "#"
+                                          },
+                                          "components": [
+                                            {
+                                              "type": "textnode",
+                                              "content": "Sign in"
+                                            }
+                                          ]
+                                        }
+                                      ]
+                                    }
+                                  ]
+                                }
+                              ]
+                            },
+                            {
+                              "name": "Cell",
+                              "draggable": ".gjs-row",
+                              "resizable": {
+                                "tl": 0,
+                                "tc": 0,
+                                "tr": 0,
+                                "cl": 0,
+                                "cr": 1,
+                                "bl": 0,
+                                "br": 0,
+                                "minDim": 1,
+                                "bc": 0,
+                                "currentUnit": 1,
+                                "step": 0.2
+                              },
+                              "classes": [
+                                {
+                                  "name": "gjs-cell",
+                                  "private": 1
+                                }
+                              ],
+                              "attributes": {
+                                "id": "igefh"
+                              },
+                              "components": [
+                                {
+                                  "type": "table",
+                                  "style": "",
+                                  "classes": [
+                                    "table-component",
+                                    "has-data-binding"
+                                  ],
+                                  "attributes": {
+                                    "chart-color": "#2c3e50",
+                                    "chart-title": "Table Title",
+                                    "data-source": "d7cc47fd-6ac4-49ea-aba5-e7e8b103cd3e",
+                                    "show-header": true,
+                                    "striped-rows": false,
+                                    "show-pagination": true,
+                                    "rows-per-page": 5,
+                                    "action-buttons": false,
+                                    "columns": [
+                                      {
+                                        "field": "content",
+                                        "label": "Content",
+                                        "columnType": "field",
+                                        "_expanded": false
+                                      },
+                                      {
+                                        "field": "ispublic",
+                                        "label": "Ispublic",
+                                        "columnType": "field",
+                                        "_expanded": false
+                                      },
+                                      {
+                                        "field": "User",
+                                        "label": "User",
+                                        "columnType": "lookup",
+                                        "lookupEntity": "f2bb0980-ba95-41ff-8406-169f0e733b8e",
+                                        "lookupField": "username",
+                                        "_expanded": false
+                                      },
+                                      {
+                                        "field": "Project",
+                                        "label": "Project",
+                                        "columnType": "lookup",
+                                        "lookupEntity": "f24211a7-b4ba-4e6a-a3f5-a8ff424a09cb",
+                                        "lookupField": "name",
+                                        "_expanded": false
+                                      },
+                                      {
+                                        "field": "",
+                                        "label": "Column 5",
+                                        "columnType": "expression",
+                                        "_expanded": true,
+                                        "expression": "Project"
+                                      },
+                                      {
+                                        "field": "",
+                                        "label": "Column 6",
+                                        "columnType": "expression",
+                                        "_expanded": true,
+                                        "expression": "Project"
+                                      }
+                                    ],
+                                    "id": "ipy3s"
+                                  },
+                                  "components": [
+                                    {
+                                      "type": "tbody",
+                                      "draggable": [
+                                        "table"
+                                      ],
+                                      "droppable": [
+                                        "tr"
+                                      ],
+                                      "components": [
+                                        {
+                                          "type": "row",
+                                          "draggable": [
+                                            "thead",
+                                            "tbody",
+                                            "tfoot"
+                                          ],
+                                          "droppable": [
+                                            "th",
+                                            "td"
+                                          ],
+                                          "classes": [
+                                            "row"
+                                          ],
+                                          "components": [
+                                            {
+                                              "type": "cell",
+                                              "draggable": [
+                                                "tr"
+                                              ],
+                                              "classes": [
+                                                "cell"
+                                              ]
+                                            }
+                                          ]
+                                        }
+                                      ]
+                                    }
+                                  ],
+                                  "chart-color": "#2c3e50",
+                                  "chart-title": "Table Title",
+                                  "data-source": "d7cc47fd-6ac4-49ea-aba5-e7e8b103cd3e",
+                                  "show-header": true,
+                                  "striped-rows": false,
+                                  "show-pagination": true,
+                                  "rows-per-page": 5,
+                                  "action-buttons": false,
+                                  "columns": [
+                                    {
+                                      "field": "content",
+                                      "label": "Content",
+                                      "columnType": "field",
+                                      "_expanded": false
+                                    },
+                                    {
+                                      "field": "ispublic",
+                                      "label": "Ispublic",
+                                      "columnType": "field",
+                                      "_expanded": false
+                                    },
+                                    {
+                                      "field": "User",
+                                      "label": "User",
+                                      "columnType": "lookup",
+                                      "lookupEntity": "f2bb0980-ba95-41ff-8406-169f0e733b8e",
+                                      "lookupField": "username",
+                                      "_expanded": false
+                                    },
+                                    {
+                                      "field": "Project",
+                                      "label": "Project",
+                                      "columnType": "lookup",
+                                      "lookupEntity": "f24211a7-b4ba-4e6a-a3f5-a8ff424a09cb",
+                                      "lookupField": "name",
+                                      "_expanded": false
+                                    },
+                                    {
+                                      "field": "",
+                                      "label": "Column 5",
+                                      "columnType": "expression",
+                                      "_expanded": true,
+                                      "expression": "Project"
+                                    },
+                                    {
+                                      "field": "",
+                                      "label": "Column 6",
+                                      "columnType": "expression",
+                                      "_expanded": true,
+                                      "expression": "Project"
+                                    }
+                                  ],
+                                  "label-field": "",
+                                  "value-field": ""
+                                }
+                              ]
+                            }
+                          ]
+                        }
+                      ],
+                      "head": {
+                        "type": "head"
+                      },
+                      "docEl": {
+                        "tagName": "html"
+                      }
+                    },
+                    "id": "bEv7sv7sFeOsxY8i"
+                  }
+                ],
+                "id": "comments-1796242021314"
+              },
+              {
+                "name": "login",
+                "frames": [
+                  {
+                    "component": {
+                      "type": "wrapper",
+                      "stylable": [
+                        "background",
+                        "background-color",
+                        "background-image",
+                        "background-repeat",
+                        "background-attachment",
+                        "background-position",
+                        "background-size"
+                      ],
+                      "components": [
+                        {
+                          "tagName": "section",
+                          "classes": [
+                            "ds-section"
+                          ],
+                          "components": [
+                            {
+                              "classes": [
+                                "ds-container"
+                              ]
+                            },
+                            {
+                              "type": "gui-form",
+                              "style": "",
+                              "classes": [
+                                "gui-form",
+                                "ds-card"
+                              ],
+                              "attributes": {
+                                "data-gui-type": "Form",
+                                "method": "POST",
+                                "id": "irz3bu"
+                              },
+                              "components": [
+                                {
+                                  "type": "gui-input-text",
+                                  "classes": [
+                                    "gui-input-field",
+                                    "ds-field"
+                                  ],
+                                  "attributes": {
+                                    "data-gui-type": "text",
+                                    "data-gui-component": "gui-input-text",
+                                    "data-label": "",
+                                    "data-placeholder": "",
+                                    "data-field-name": "",
+                                    "data-required": "false",
+                                    "data-min": "",
+                                    "data-max": "",
+                                    "data-step": ""
+                                  },
+                                  "components": [
+                                    {
+                                      "type": "label",
+                                      "classes": [
+                                        "ds-label"
+                                      ],
+                                      "components": [
+                                        {
+                                          "type": "textnode",
+                                          "content": "Text"
+                                        }
+                                      ]
+                                    },
+                                    {
+                                      "tagName": "input",
+                                      "void": true,
+                                      "classes": [
+                                        "ds-input"
+                                      ],
+                                      "attributes": {
+                                        "type": "text",
+                                        "placeholder": "Enter text"
+                                      }
+                                    }
+                                  ],
+                                  "input-label": "",
+                                  "field-name": "",
+                                  "placeholder": "",
+                                  "required": ""
+                                },
+                                {
+                                  "type": "gui-input-password",
+                                  "classes": [
+                                    "gui-input-field",
+                                    "ds-field"
+                                  ],
+                                  "attributes": {
+                                    "data-gui-type": "password",
+                                    "data-gui-component": "gui-input-password",
+                                    "data-label": "",
+                                    "data-placeholder": "",
+                                    "data-field-name": "",
+                                    "data-required": "false",
+                                    "data-min": "",
+                                    "data-max": "",
+                                    "data-step": ""
+                                  },
+                                  "components": [
+                                    {
+                                      "type": "label",
+                                      "classes": [
+                                        "ds-label"
+                                      ],
+                                      "components": [
+                                        {
+                                          "type": "textnode",
+                                          "content": "Password"
+                                        }
+                                      ]
+                                    },
+                                    {
+                                      "tagName": "input",
+                                      "void": true,
+                                      "classes": [
+                                        "ds-input"
+                                      ],
+                                      "attributes": {
+                                        "type": "password",
+                                        "placeholder": "Enter password"
+                                      }
+                                    }
+                                  ],
+                                  "input-label": "",
+                                  "field-name": "",
+                                  "placeholder": "",
+                                  "required": ""
+                                },
+                                {
+                                  "type": "action-button",
+                                  "style": "",
+                                  "classes": [
+                                    "action-button-component"
+                                  ],
+                                  "attributes": {
+                                    "type": "button",
+                                    "id": "i8njrc",
+                                    "data-action-type": "run-method",
+                                    "data-confirmation": "false",
+                                    "data-confirmation-message": "Are you sure?",
+                                    "button-label": "Button"
+                                  },
+                                  "action-type": "run-method",
+                                  "components": [
+                                    {
+                                      "type": "textnode",
+                                      "content": "Button"
+                                    }
+                                  ],
+                                  "method-class": "f2bb0980-ba95-41ff-8406-169f0e733b8e",
+                                  "method": "",
+                                  "instance-source": ""
+                                },
+                                {
+                                  "type": "text",
+                                  "attributes": {
+                                    "id": "inpgvt"
+                                  },
+                                  "components": [
+                                    {
+                                      "type": "textnode",
+                                      "content": "\n            Drag input fields here\n          "
+                                    }
+                                  ]
+                                }
+                              ],
+                              "data-source": "",
+                              "form-name": "",
+                              "form-method": "POST",
+                              "form-action": "create"
+                            }
+                          ]
+                        }
+                      ],
+                      "head": {
+                        "type": "head"
+                      },
+                      "docEl": {
+                        "tagName": "html"
+                      }
+                    },
+                    "id": "qpYo1ejY4tV2uAI0"
+                  }
+                ],
+                "id": "login-1796250417129",
+                "route_path": "/login",
+                "besserBaseSnapshot": "{\"components\":[{\"tagName\":\"section\",\"classes\":[\"ds-section\"],\"components\":[{\"classes\":[\"ds-container\"]},{\"type\":\"gui-form\",\"style\":\"\",\"classes\":[\"gui-form\",\"ds-card\"],\"attributes\":{\"data-gui-type\":\"Form\",\"method\":\"POST\",\"id\":\"irz3bu\"},\"components\":[{\"type\":\"gui-input-text\",\"classes\":[\"gui-input-field\",\"ds-field\"],\"attributes\":{\"data-gui-type\":\"text\",\"data-gui-component\":\"gui-input-text\",\"data-label\":\"\",\"data-placeholder\":\"\",\"data-field-name\":\"\",\"data-required\":\"false\",\"data-min\":\"\",\"data-max\":\"\",\"data-step\":\"\"},\"components\":[{\"type\":\"label\",\"classes\":[\"ds-label\"],\"components\":[{\"type\":\"textnode\",\"content\":\"Text\"}]},{\"tagName\":\"input\",\"void\":true,\"classes\":[\"ds-input\"],\"attributes\":{\"type\":\"text\",\"placeholder\":\"Enter text\"}}],\"input-label\":\"\",\"field-name\":\"\",\"placeholder\":\"\",\"required\":\"\"},{\"type\":\"gui-input-password\",\"classes\":[\"gui-input-field\",\"ds-field\"],\"attributes\":{\"data-gui-type\":\"password\",\"data-gui-component\":\"gui-input-password\",\"data-label\":\"\",\"data-placeholder\":\"\",\"data-field-name\":\"\",\"data-required\":\"false\",\"data-min\":\"\",\"data-max\":\"\",\"data-step\":\"\"},\"components\":[{\"type\":\"label\",\"classes\":[\"ds-label\"],\"components\":[{\"type\":\"textnode\",\"content\":\"Password\"}]},{\"tagName\":\"input\",\"void\":true,\"classes\":[\"ds-input\"],\"attributes\":{\"type\":\"password\",\"placeholder\":\"Enter password\"}}],\"input-label\":\"\",\"field-name\":\"\",\"placeholder\":\"\",\"required\":\"\"},{\"type\":\"action-button\",\"style\":\"\",\"classes\":[\"action-button-component\"],\"attributes\":{\"type\":\"button\",\"id\":\"i8njrc\",\"data-action-type\":\"run-method\",\"data-confirmation\":\"false\",\"data-confirmation-message\":\"Are you sure?\",\"button-label\":\"Button\"},\"action-type\":\"run-method\",\"components\":[{\"type\":\"textnode\",\"content\":\"Button\"}],\"method-class\":\"f2bb0980-ba95-41ff-8406-169f0e733b8e\",\"method\":\"\",\"instance-source\":\"\"},{\"type\":\"text\",\"attributes\":{\"id\":\"inpgvt\"},\"components\":[{\"type\":\"textnode\",\"content\":\"\\n            Drag input fields here\\n          \"}]}],\"data-source\":\"\",\"form-name\":\"\",\"form-method\":\"POST\",\"form-action\":\"create\"}]}],\"css\":[{\"selectors\":[\"#irz3bu\"],\"style\":{\"min-height\":\"120px\"}},{\"selectors\":[\"#i8njrc\"],\"style\":{\"display\":\"inline-flex\",\"align-items\":\"center\",\"padding\":\"6px 14px\",\"background\":\"linear-gradient(90deg, #2563eb 0%, #1e40af 100%)\",\"color\":\"#fff\",\"text-decoration\":\"none\",\"border-radius\":\"4px\",\"font-size\":\"13px\",\"font-weight\":\"600\",\"letter-spacing\":\"0.01em\",\"cursor\":\"pointer\",\"border\":\"none\",\"box-shadow\":\"0 1px 4px rgba(37,99,235,0.10)\",\"transition\":\"background 0.2s\"}},{\"selectors\":[\"#inpgvt\"],\"style\":{\"font-size\":\"12px\",\"color\":\"#9ca3af\",\"text-align\":\"center\",\"padding\":\"10px\",\"border\":\"2px dashed var(--ds-border, #e2e8f0)\",\"border-radius\":\"6px\"}}]}"
               }
             ],
             "styles": [
@@ -2813,7 +3528,82 @@
               },
               {
                 "selectors": [
-                  "#iaegd"
+                  "#i4gjw"
+                ],
+                "style": {
+                  "display": "flex",
+                  "height": "100vh",
+                  "font-family": "Arial, sans-serif"
+                }
+              },
+              {
+                "selectors": [
+                  {
+                    "name": "gjs-row",
+                    "private": 1
+                  }
+                ],
+                "style": {
+                  "display": "table",
+                  "padding-top": "10px",
+                  "padding-right": "10px",
+                  "padding-bottom": "10px",
+                  "padding-left": "10px",
+                  "width": "100%"
+                }
+              },
+              {
+                "selectors": [
+                  {
+                    "name": "gjs-cell",
+                    "private": 1
+                  }
+                ],
+                "style": {
+                  "width": "100%",
+                  "display": "block"
+                },
+                "mediaText": "(max-width: 768px)",
+                "atRuleType": "media"
+              },
+              {
+                "selectors": [
+                  "gjs-cell30"
+                ],
+                "style": {
+                  "width": "100%",
+                  "display": "block"
+                },
+                "mediaText": "(max-width: 768px)",
+                "atRuleType": "media"
+              },
+              {
+                "selectors": [
+                  "gjs-cell70"
+                ],
+                "style": {
+                  "width": "100%",
+                  "display": "block"
+                },
+                "mediaText": "(max-width: 768px)",
+                "atRuleType": "media"
+              },
+              {
+                "selectors": [
+                  {
+                    "name": "gjs-cell",
+                    "private": 1
+                  }
+                ],
+                "style": {
+                  "width": "8%",
+                  "display": "table-cell",
+                  "height": "75px"
+                }
+              },
+              {
+                "selectors": [
+                  "#iaegd-2"
                 ],
                 "style": {
                   "margin-top": "0",
@@ -2824,7 +3614,7 @@
               },
               {
                 "selectors": [
-                  "#igr3o"
+                  "#igr3o-2"
                 ],
                 "style": {
                   "color": "#666",
@@ -2833,7 +3623,7 @@
               },
               {
                 "selectors": [
-                  "#table-comment-2"
+                  "#table-comment-2-2"
                 ],
                 "style": {
                   "width": "100%",
@@ -2842,7 +3632,7 @@
               },
               {
                 "selectors": [
-                  "#i7ngt"
+                  "#i7ngt-2"
                 ],
                 "style": {
                   "flex": "1",
@@ -2853,12 +3643,137 @@
               },
               {
                 "selectors": [
-                  "#i4gjw"
+                  "gjs-cell30"
+                ],
+                "style": {
+                  "width": "30%"
+                }
+              },
+              {
+                "selectors": [
+                  "gjs-cell70"
+                ],
+                "style": {
+                  "width": "70%"
+                }
+              },
+              {
+                "selectors": [
+                  "#io0pn"
+                ],
+                "style": {
+                  "width": "30%"
+                }
+              },
+              {
+                "selectors": [
+                  "#igefh"
+                ],
+                "style": {
+                  "width": "70%"
+                }
+              },
+              {
+                "selectors": [
+                  "#ipy3s"
+                ],
+                "style": {
+                  "width": "100%",
+                  "min-height": "400px"
+                }
+              },
+              {
+                "selectors": [
+                  "#i3jjm"
                 ],
                 "style": {
                   "display": "flex",
-                  "height": "100vh",
-                  "font-family": "Arial, sans-serif"
+                  "gap": "0.5rem",
+                  "align-items": "center"
+                }
+              },
+              {
+                "selectors": [
+                  "#inpgvt"
+                ],
+                "style": {
+                  "font-size": "12px",
+                  "color": "#9ca3af",
+                  "text-align": "center",
+                  "padding": "10px",
+                  "border": "2px dashed var(--ds-border, #e2e8f0)",
+                  "border-radius": "6px"
+                }
+              },
+              {
+                "selectors": [
+                  "#irz3bu"
+                ],
+                "style": {
+                  "min-height": "120px"
+                }
+              },
+              {
+                "selectors": [
+                  "#i8njrc"
+                ],
+                "style": {
+                  "display": "inline-flex",
+                  "align-items": "center",
+                  "padding": "6px 14px",
+                  "background": "linear-gradient(90deg, #2563eb 0%, #1e40af 100%)",
+                  "color": "#fff",
+                  "text-decoration": "none",
+                  "border-radius": "4px",
+                  "font-size": "13px",
+                  "font-weight": "600",
+                  "letter-spacing": "0.01em",
+                  "cursor": "pointer",
+                  "border": "none",
+                  "box-shadow": "0 1px 4px rgba(37,99,235,0.10)",
+                  "transition": "background 0.2s"
+                }
+              },
+              {
+                "selectors": [
+                  "#iq2nsm"
+                ],
+                "style": {
+                  "display": "inline-flex",
+                  "align-items": "center",
+                  "padding": "6px 14px",
+                  "background": "linear-gradient(90deg, #2563eb 0%, #1e40af 100%)",
+                  "color": "#fff",
+                  "text-decoration": "none",
+                  "border-radius": "4px",
+                  "font-size": "13px",
+                  "font-weight": "600",
+                  "letter-spacing": "0.01em",
+                  "cursor": "pointer",
+                  "border": "none",
+                  "box-shadow": "0 1px 4px rgba(37,99,235,0.10)",
+                  "transition": "background 0.2s"
+                }
+              },
+              {
+                "selectors": [
+                  "#i21qjj"
+                ],
+                "style": {
+                  "display": "inline-flex",
+                  "align-items": "center",
+                  "padding": "6px 14px",
+                  "background": "linear-gradient(90deg, #2563eb 0%, #1e40af 100%)",
+                  "color": "#fff",
+                  "text-decoration": "none",
+                  "border-radius": "4px",
+                  "font-size": "13px",
+                  "font-weight": "600",
+                  "letter-spacing": "0.01em",
+                  "cursor": "pointer",
+                  "border": "none",
+                  "box-shadow": "0 1px 4px rgba(37,99,235,0.10)",
+                  "transition": "background 0.2s"
                 }
               }
             ],
@@ -2866,7 +3781,1595 @@
             "symbols": [],
             "version": "0.21.13"
           },
-          "lastUpdate": "2026-12-02T13:59:03.090Z"
+          "lastUpdate": "2026-12-04T11:20:06.445Z"
+        }
+      ],
+      "ObjectDiagram": [
+        {
+          "id": "21d4513c-3025-4c40-b3ee-9f53e46af904",
+          "title": "Object Diagram",
+          "model": {
+            "version": "3.0.0",
+            "type": "ObjectDiagram",
+            "size": {
+              "width": 820,
+              "height": 740
+            },
+            "interactive": {
+              "elements": {},
+              "relationships": {}
+            },
+            "elements": {
+              "fcefd80e-1140-456a-a7fb-2df43462bf2a": {
+                "id": "fcefd80e-1140-456a-a7fb-2df43462bf2a",
+                "name": "testUser",
+                "type": "ObjectName",
+                "owner": null,
+                "bounds": {
+                  "x": -260,
+                  "y": -210,
+                  "width": 160,
+                  "height": 220
+                },
+                "attributes": [
+                  "97b6249e-9641-42e0-b66c-2c15f46801a1",
+                  "a52532b5-5e33-41c4-a456-71bc4a3ffa84",
+                  "33cb799b-31e5-4f4a-b3f0-6554da63e59d",
+                  "0270f7de-6568-4e82-a0a1-dc509cb87a18",
+                  "bc9c0c31-5de7-479c-a02c-22c228eb4703",
+                  "e2daf684-47e6-40ec-ab96-1d7a05b245a7"
+                ],
+                "methods": [],
+                "classId": "f2bb0980-ba95-41ff-8406-169f0e733b8e",
+                "className": "User"
+              },
+              "97b6249e-9641-42e0-b66c-2c15f46801a1": {
+                "id": "97b6249e-9641-42e0-b66c-2c15f46801a1",
+                "name": "username = ",
+                "type": "ObjectAttribute",
+                "owner": "fcefd80e-1140-456a-a7fb-2df43462bf2a",
+                "bounds": {
+                  "x": -259.5,
+                  "y": -169.5,
+                  "width": 159,
+                  "height": 30
+                },
+                "code": "",
+                "visibility": "public",
+                "attributeType": "str",
+                "implementationType": "none",
+                "stateMachineId": "",
+                "quantumCircuitId": "",
+                "neuralNetworkId": "",
+                "isOptional": false,
+                "isDerived": false,
+                "isId": false,
+                "isExternalId": false,
+                "attributeId": "a084669c-e146-44dd-8c63-fa377e9a0a8e"
+              },
+              "a52532b5-5e33-41c4-a456-71bc4a3ffa84": {
+                "id": "a52532b5-5e33-41c4-a456-71bc4a3ffa84",
+                "name": "email = test@example.com",
+                "type": "ObjectAttribute",
+                "owner": "fcefd80e-1140-456a-a7fb-2df43462bf2a",
+                "bounds": {
+                  "x": -259.5,
+                  "y": -139.5,
+                  "width": 159,
+                  "height": 30
+                },
+                "code": "",
+                "visibility": "public",
+                "attributeType": "str",
+                "implementationType": "none",
+                "stateMachineId": "",
+                "quantumCircuitId": "",
+                "neuralNetworkId": "",
+                "isOptional": false,
+                "isDerived": false,
+                "isId": false,
+                "isExternalId": false,
+                "attributeId": "25854d62-d087-4ced-a1b2-2d41d05c8743"
+              },
+              "33cb799b-31e5-4f4a-b3f0-6554da63e59d": {
+                "id": "33cb799b-31e5-4f4a-b3f0-6554da63e59d",
+                "name": "firstName = ",
+                "type": "ObjectAttribute",
+                "owner": "fcefd80e-1140-456a-a7fb-2df43462bf2a",
+                "bounds": {
+                  "x": -259.5,
+                  "y": -109.5,
+                  "width": 159,
+                  "height": 30
+                },
+                "code": "",
+                "visibility": "public",
+                "attributeType": "str",
+                "implementationType": "none",
+                "stateMachineId": "",
+                "quantumCircuitId": "",
+                "neuralNetworkId": "",
+                "isOptional": false,
+                "isDerived": false,
+                "isId": false,
+                "isExternalId": false,
+                "attributeId": "cdf2e66f-7ab0-4fc9-945d-b3e2974a87c3"
+              },
+              "0270f7de-6568-4e82-a0a1-dc509cb87a18": {
+                "id": "0270f7de-6568-4e82-a0a1-dc509cb87a18",
+                "name": "lastName = ",
+                "type": "ObjectAttribute",
+                "owner": "fcefd80e-1140-456a-a7fb-2df43462bf2a",
+                "bounds": {
+                  "x": -259.5,
+                  "y": -79.5,
+                  "width": 159,
+                  "height": 30
+                },
+                "code": "",
+                "visibility": "public",
+                "attributeType": "str",
+                "implementationType": "none",
+                "stateMachineId": "",
+                "quantumCircuitId": "",
+                "neuralNetworkId": "",
+                "isOptional": false,
+                "isDerived": false,
+                "isId": false,
+                "isExternalId": false,
+                "attributeId": "e8fd3c8f-77c5-4a5b-b434-ef0ad4f8b88a"
+              },
+              "bc9c0c31-5de7-479c-a02c-22c228eb4703": {
+                "id": "bc9c0c31-5de7-479c-a02c-22c228eb4703",
+                "name": "studentid = ",
+                "type": "ObjectAttribute",
+                "owner": "fcefd80e-1140-456a-a7fb-2df43462bf2a",
+                "bounds": {
+                  "x": -259.5,
+                  "y": -49.5,
+                  "width": 159,
+                  "height": 30
+                },
+                "code": "",
+                "visibility": "public",
+                "attributeType": "int",
+                "implementationType": "none",
+                "stateMachineId": "",
+                "quantumCircuitId": "",
+                "neuralNetworkId": "",
+                "isOptional": false,
+                "isDerived": false,
+                "isId": false,
+                "isExternalId": false,
+                "attributeId": "8bf62ad9-2c5e-44f6-bc9b-6b7a078d6966"
+              },
+              "e2daf684-47e6-40ec-ab96-1d7a05b245a7": {
+                "id": "e2daf684-47e6-40ec-ab96-1d7a05b245a7",
+                "name": "userType = User",
+                "type": "ObjectAttribute",
+                "owner": "fcefd80e-1140-456a-a7fb-2df43462bf2a",
+                "bounds": {
+                  "x": -259.5,
+                  "y": -19.5,
+                  "width": 159,
+                  "height": 30
+                },
+                "code": "",
+                "visibility": "public",
+                "attributeType": "Usertype",
+                "implementationType": "none",
+                "stateMachineId": "",
+                "quantumCircuitId": "",
+                "neuralNetworkId": "",
+                "isOptional": false,
+                "isDerived": false,
+                "isId": false,
+                "isExternalId": false,
+                "attributeId": "6432bce1-1dc4-4b78-8635-b415c3539176"
+              },
+              "7129c5b5-f1b5-46a6-8f1d-93b5985605f7": {
+                "id": "7129c5b5-f1b5-46a6-8f1d-93b5985605f7",
+                "name": "testproject",
+                "type": "ObjectName",
+                "owner": null,
+                "bounds": {
+                  "x": 90,
+                  "y": -200,
+                  "width": 300,
+                  "height": 160
+                },
+                "attributes": [
+                  "a5c071ec-a8fe-4b6b-bf9d-d8f8e4741158",
+                  "487cbf02-16cd-421a-862c-1653a41ebf5e",
+                  "005a054b-2edd-438e-8df8-87d15e2863cc",
+                  "8933c515-3f08-4962-82c8-761a7684428c"
+                ],
+                "methods": [],
+                "classId": "f24211a7-b4ba-4e6a-a3f5-a8ff424a09cb",
+                "className": "Project"
+              },
+              "a5c071ec-a8fe-4b6b-bf9d-d8f8e4741158": {
+                "id": "a5c071ec-a8fe-4b6b-bf9d-d8f8e4741158",
+                "name": "name = testproject",
+                "type": "ObjectAttribute",
+                "owner": "7129c5b5-f1b5-46a6-8f1d-93b5985605f7",
+                "bounds": {
+                  "x": 90.5,
+                  "y": -159.5,
+                  "width": 299,
+                  "height": 30
+                },
+                "code": "",
+                "visibility": "public",
+                "attributeType": "str",
+                "implementationType": "none",
+                "stateMachineId": "",
+                "quantumCircuitId": "",
+                "neuralNetworkId": "",
+                "isOptional": false,
+                "isDerived": false,
+                "isId": false,
+                "isExternalId": false
+              },
+              "487cbf02-16cd-421a-862c-1653a41ebf5e": {
+                "id": "487cbf02-16cd-421a-862c-1653a41ebf5e",
+                "name": "description = lorem ipsum",
+                "type": "ObjectAttribute",
+                "owner": "7129c5b5-f1b5-46a6-8f1d-93b5985605f7",
+                "bounds": {
+                  "x": 90.5,
+                  "y": -129.5,
+                  "width": 299,
+                  "height": 30
+                },
+                "code": "",
+                "visibility": "public",
+                "attributeType": "str",
+                "implementationType": "none",
+                "stateMachineId": "",
+                "quantumCircuitId": "",
+                "neuralNetworkId": "",
+                "isOptional": false,
+                "isDerived": false,
+                "isId": false,
+                "isExternalId": false
+              },
+              "005a054b-2edd-438e-8df8-87d15e2863cc": {
+                "id": "005a054b-2edd-438e-8df8-87d15e2863cc",
+                "name": "status = proposed",
+                "type": "ObjectAttribute",
+                "owner": "7129c5b5-f1b5-46a6-8f1d-93b5985605f7",
+                "bounds": {
+                  "x": 90.5,
+                  "y": -99.5,
+                  "width": 299,
+                  "height": 30
+                },
+                "code": "",
+                "visibility": "public",
+                "attributeType": "ProjectStatus",
+                "implementationType": "none",
+                "stateMachineId": "",
+                "quantumCircuitId": "",
+                "neuralNetworkId": "",
+                "isOptional": false,
+                "isDerived": false,
+                "isId": false,
+                "isExternalId": false
+              },
+              "8933c515-3f08-4962-82c8-761a7684428c": {
+                "id": "8933c515-3f08-4962-82c8-761a7684428c",
+                "name": "type = IndependentScientificWork",
+                "type": "ObjectAttribute",
+                "owner": "7129c5b5-f1b5-46a6-8f1d-93b5985605f7",
+                "bounds": {
+                  "x": 90.5,
+                  "y": -69.5,
+                  "width": 299,
+                  "height": 30
+                },
+                "code": "",
+                "visibility": "public",
+                "attributeType": "ProjectType",
+                "implementationType": "none",
+                "stateMachineId": "",
+                "quantumCircuitId": "",
+                "neuralNetworkId": "",
+                "isOptional": false,
+                "isDerived": false,
+                "isId": false,
+                "isExternalId": false
+              },
+              "60187ef4-bd45-41ea-acdb-ecc7fcbcd648": {
+                "id": "60187ef4-bd45-41ea-acdb-ecc7fcbcd648",
+                "name": "privateComment",
+                "type": "ObjectName",
+                "owner": null,
+                "bounds": {
+                  "x": -110,
+                  "y": 90,
+                  "width": 290,
+                  "height": 100
+                },
+                "attributes": [
+                  "d1d902d2-db3d-4068-8adb-b1966b3b103f",
+                  "6387471e-7934-402e-8541-2884836f73e0"
+                ],
+                "methods": [],
+                "classId": "d7cc47fd-6ac4-49ea-aba5-e7e8b103cd3e",
+                "className": "Comment"
+              },
+              "d1d902d2-db3d-4068-8adb-b1966b3b103f": {
+                "id": "d1d902d2-db3d-4068-8adb-b1966b3b103f",
+                "name": "content = should not be visible to all",
+                "type": "ObjectAttribute",
+                "owner": "60187ef4-bd45-41ea-acdb-ecc7fcbcd648",
+                "bounds": {
+                  "x": -109.5,
+                  "y": 130.5,
+                  "width": 289,
+                  "height": 30
+                },
+                "code": "",
+                "visibility": "public",
+                "attributeType": "str",
+                "implementationType": "none",
+                "stateMachineId": "",
+                "quantumCircuitId": "",
+                "neuralNetworkId": "",
+                "isOptional": false,
+                "isDerived": false,
+                "isId": false,
+                "isExternalId": false
+              },
+              "6387471e-7934-402e-8541-2884836f73e0": {
+                "id": "6387471e-7934-402e-8541-2884836f73e0",
+                "name": "ispublic = false",
+                "type": "ObjectAttribute",
+                "owner": "60187ef4-bd45-41ea-acdb-ecc7fcbcd648",
+                "bounds": {
+                  "x": -109.5,
+                  "y": 160.5,
+                  "width": 289,
+                  "height": 30
+                },
+                "code": "",
+                "visibility": "public",
+                "attributeType": "bool",
+                "implementationType": "none",
+                "stateMachineId": "",
+                "quantumCircuitId": "",
+                "neuralNetworkId": "",
+                "isOptional": false,
+                "isDerived": false,
+                "isId": false,
+                "isExternalId": false
+              },
+              "430f1a47-bb07-476f-92ef-e833431f01a8": {
+                "id": "430f1a47-bb07-476f-92ef-e833431f01a8",
+                "name": "publicComment",
+                "type": "ObjectName",
+                "owner": null,
+                "bounds": {
+                  "x": -100,
+                  "y": -350,
+                  "width": 270,
+                  "height": 100
+                },
+                "attributes": [
+                  "648aa1fd-7fad-430b-be9d-3f03432092bf",
+                  "7c47f373-bbec-49c3-bb4f-83e58d22817f"
+                ],
+                "methods": [],
+                "classId": "d7cc47fd-6ac4-49ea-aba5-e7e8b103cd3e",
+                "className": "Comment"
+              },
+              "648aa1fd-7fad-430b-be9d-3f03432092bf": {
+                "id": "648aa1fd-7fad-430b-be9d-3f03432092bf",
+                "name": "content = should be visible to all",
+                "type": "ObjectAttribute",
+                "owner": "430f1a47-bb07-476f-92ef-e833431f01a8",
+                "bounds": {
+                  "x": -99.5,
+                  "y": -309.5,
+                  "width": 269,
+                  "height": 30
+                },
+                "code": "",
+                "visibility": "public",
+                "attributeType": "str",
+                "implementationType": "none",
+                "stateMachineId": "",
+                "quantumCircuitId": "",
+                "neuralNetworkId": "",
+                "isOptional": false,
+                "isDerived": false,
+                "isId": false,
+                "isExternalId": false
+              },
+              "7c47f373-bbec-49c3-bb4f-83e58d22817f": {
+                "id": "7c47f373-bbec-49c3-bb4f-83e58d22817f",
+                "name": "ispublic = true",
+                "type": "ObjectAttribute",
+                "owner": "430f1a47-bb07-476f-92ef-e833431f01a8",
+                "bounds": {
+                  "x": -99.5,
+                  "y": -279.5,
+                  "width": 269,
+                  "height": 30
+                },
+                "code": "",
+                "visibility": "public",
+                "attributeType": "bool",
+                "implementationType": "none",
+                "stateMachineId": "",
+                "quantumCircuitId": "",
+                "neuralNetworkId": "",
+                "isOptional": false,
+                "isDerived": false,
+                "isId": false,
+                "isExternalId": false
+              }
+            },
+            "relationships": {
+              "ae177b03-52e7-46dd-bcc4-cdc34a67913a": {
+                "id": "ae177b03-52e7-46dd-bcc4-cdc34a67913a",
+                "name": "managers",
+                "type": "ObjectLink",
+                "owner": null,
+                "bounds": {
+                  "x": -100,
+                  "y": -120,
+                  "width": 190,
+                  "height": 1
+                },
+                "path": [
+                  {
+                    "x": 0,
+                    "y": 0
+                  },
+                  {
+                    "x": 190,
+                    "y": 0
+                  }
+                ],
+                "source": {
+                  "direction": "Right",
+                  "element": "fcefd80e-1140-456a-a7fb-2df43462bf2a"
+                },
+                "target": {
+                  "direction": "Upleft",
+                  "element": "7129c5b5-f1b5-46a6-8f1d-93b5985605f7"
+                },
+                "isManuallyLayouted": false,
+                "associationId": "de68535f-4b8d-40a8-a0f8-43cb3c802584"
+              },
+              "dbb26cb8-2f72-4ee7-bb1e-39d598e201dd": {
+                "id": "dbb26cb8-2f72-4ee7-bb1e-39d598e201dd",
+                "name": "*-1",
+                "type": "ObjectLink",
+                "owner": null,
+                "bounds": {
+                  "x": -180,
+                  "y": 10,
+                  "width": 70,
+                  "height": 130
+                },
+                "path": [
+                  {
+                    "x": 0,
+                    "y": 0
+                  },
+                  {
+                    "x": 0,
+                    "y": 130
+                  },
+                  {
+                    "x": 70,
+                    "y": 130
+                  }
+                ],
+                "source": {
+                  "direction": "Down",
+                  "element": "fcefd80e-1140-456a-a7fb-2df43462bf2a"
+                },
+                "target": {
+                  "direction": "Left",
+                  "element": "60187ef4-bd45-41ea-acdb-ecc7fcbcd648"
+                },
+                "isManuallyLayouted": false,
+                "associationId": "35242b21-2849-4a2d-b1cb-08c24a1381c2"
+              },
+              "a9d346ef-b23e-4bde-b3fe-2a70cb2a28ff": {
+                "id": "a9d346ef-b23e-4bde-b3fe-2a70cb2a28ff",
+                "name": "*-1",
+                "type": "ObjectLink",
+                "owner": null,
+                "bounds": {
+                  "x": 180,
+                  "y": -40,
+                  "width": 60,
+                  "height": 180
+                },
+                "path": [
+                  {
+                    "x": 0,
+                    "y": 180
+                  },
+                  {
+                    "x": 60,
+                    "y": 180
+                  },
+                  {
+                    "x": 60,
+                    "y": 0
+                  }
+                ],
+                "source": {
+                  "direction": "Right",
+                  "element": "60187ef4-bd45-41ea-acdb-ecc7fcbcd648"
+                },
+                "target": {
+                  "direction": "Down",
+                  "element": "7129c5b5-f1b5-46a6-8f1d-93b5985605f7"
+                },
+                "isManuallyLayouted": false,
+                "associationId": "23a4fd52-52d0-4759-a4e4-8e4e2878d543"
+              },
+              "4b820e41-5148-4dea-90ea-312faa7df0c3": {
+                "id": "4b820e41-5148-4dea-90ea-312faa7df0c3",
+                "name": "*-1",
+                "type": "ObjectLink",
+                "owner": null,
+                "bounds": {
+                  "x": -180,
+                  "y": -300,
+                  "width": 80,
+                  "height": 90
+                },
+                "path": [
+                  {
+                    "x": 0,
+                    "y": 90
+                  },
+                  {
+                    "x": 0,
+                    "y": 0
+                  },
+                  {
+                    "x": 80,
+                    "y": 0
+                  }
+                ],
+                "source": {
+                  "direction": "Up",
+                  "element": "fcefd80e-1140-456a-a7fb-2df43462bf2a"
+                },
+                "target": {
+                  "direction": "Left",
+                  "element": "430f1a47-bb07-476f-92ef-e833431f01a8"
+                },
+                "isManuallyLayouted": false,
+                "associationId": "35242b21-2849-4a2d-b1cb-08c24a1381c2"
+              },
+              "8fa0e29f-61ec-4c40-a1d7-6bb5bd2e3c99": {
+                "id": "8fa0e29f-61ec-4c40-a1d7-6bb5bd2e3c99",
+                "name": "*-1",
+                "type": "ObjectLink",
+                "owner": null,
+                "bounds": {
+                  "x": 170,
+                  "y": -300,
+                  "width": 70,
+                  "height": 100
+                },
+                "path": [
+                  {
+                    "x": 70,
+                    "y": 100
+                  },
+                  {
+                    "x": 70,
+                    "y": 0
+                  },
+                  {
+                    "x": 0,
+                    "y": 0
+                  }
+                ],
+                "source": {
+                  "direction": "Up",
+                  "element": "7129c5b5-f1b5-46a6-8f1d-93b5985605f7"
+                },
+                "target": {
+                  "direction": "Right",
+                  "element": "430f1a47-bb07-476f-92ef-e833431f01a8"
+                },
+                "isManuallyLayouted": false,
+                "associationId": "23a4fd52-52d0-4759-a4e4-8e4e2878d543"
+              }
+            },
+            "assessments": {},
+            "referenceDiagramData": {
+              "version": "3.0.0",
+              "type": "ClassDiagram",
+              "size": {
+                "width": 900,
+                "height": 940
+              },
+              "interactive": {
+                "elements": {},
+                "relationships": {}
+              },
+              "elements": {
+                "f2bb0980-ba95-41ff-8406-169f0e733b8e": {
+                  "id": "f2bb0980-ba95-41ff-8406-169f0e733b8e",
+                  "name": "User",
+                  "type": "Class",
+                  "owner": null,
+                  "bounds": {
+                    "x": -210,
+                    "y": -180,
+                    "width": 230,
+                    "height": 250
+                  },
+                  "attributes": [
+                    "a084669c-e146-44dd-8c63-fa377e9a0a8e",
+                    "25854d62-d087-4ced-a1b2-2d41d05c8743",
+                    "cdf2e66f-7ab0-4fc9-945d-b3e2974a87c3",
+                    "e8fd3c8f-77c5-4a5b-b434-ef0ad4f8b88a",
+                    "8bf62ad9-2c5e-44f6-bc9b-6b7a078d6966",
+                    "6432bce1-1dc4-4b78-8635-b415c3539176"
+                  ],
+                  "methods": [
+                    "4cd14ade-64d8-4a24-b856-fddc4637ba65"
+                  ]
+                },
+                "a084669c-e146-44dd-8c63-fa377e9a0a8e": {
+                  "id": "a084669c-e146-44dd-8c63-fa377e9a0a8e",
+                  "name": "username",
+                  "type": "ClassAttribute",
+                  "owner": "f2bb0980-ba95-41ff-8406-169f0e733b8e",
+                  "bounds": {
+                    "x": -209.5,
+                    "y": -139.5,
+                    "width": 229,
+                    "height": 30
+                  },
+                  "code": "",
+                  "visibility": "public",
+                  "attributeType": "str",
+                  "implementationType": "none",
+                  "stateMachineId": "",
+                  "quantumCircuitId": "",
+                  "neuralNetworkId": "",
+                  "isOptional": true,
+                  "isDerived": false,
+                  "isId": false,
+                  "isExternalId": false
+                },
+                "25854d62-d087-4ced-a1b2-2d41d05c8743": {
+                  "id": "25854d62-d087-4ced-a1b2-2d41d05c8743",
+                  "name": "email",
+                  "type": "ClassAttribute",
+                  "owner": "f2bb0980-ba95-41ff-8406-169f0e733b8e",
+                  "bounds": {
+                    "x": -209.5,
+                    "y": -109.5,
+                    "width": 229,
+                    "height": 30
+                  },
+                  "code": "",
+                  "visibility": "public",
+                  "attributeType": "str",
+                  "implementationType": "none",
+                  "stateMachineId": "",
+                  "quantumCircuitId": "",
+                  "neuralNetworkId": "",
+                  "isOptional": false,
+                  "isDerived": false,
+                  "isId": true,
+                  "isExternalId": false
+                },
+                "cdf2e66f-7ab0-4fc9-945d-b3e2974a87c3": {
+                  "id": "cdf2e66f-7ab0-4fc9-945d-b3e2974a87c3",
+                  "name": "firstName",
+                  "type": "ClassAttribute",
+                  "owner": "f2bb0980-ba95-41ff-8406-169f0e733b8e",
+                  "bounds": {
+                    "x": -209.5,
+                    "y": -79.5,
+                    "width": 229,
+                    "height": 30
+                  },
+                  "code": "",
+                  "visibility": "public",
+                  "attributeType": "str",
+                  "implementationType": "none",
+                  "stateMachineId": "",
+                  "quantumCircuitId": "",
+                  "neuralNetworkId": "",
+                  "isOptional": true,
+                  "isDerived": false,
+                  "isId": false,
+                  "isExternalId": false
+                },
+                "e8fd3c8f-77c5-4a5b-b434-ef0ad4f8b88a": {
+                  "id": "e8fd3c8f-77c5-4a5b-b434-ef0ad4f8b88a",
+                  "name": "lastName",
+                  "type": "ClassAttribute",
+                  "owner": "f2bb0980-ba95-41ff-8406-169f0e733b8e",
+                  "bounds": {
+                    "x": -209.5,
+                    "y": -49.5,
+                    "width": 229,
+                    "height": 30
+                  },
+                  "code": "",
+                  "visibility": "public",
+                  "attributeType": "str",
+                  "implementationType": "none",
+                  "stateMachineId": "",
+                  "quantumCircuitId": "",
+                  "neuralNetworkId": "",
+                  "isOptional": true,
+                  "isDerived": false,
+                  "isId": false,
+                  "isExternalId": false
+                },
+                "8bf62ad9-2c5e-44f6-bc9b-6b7a078d6966": {
+                  "id": "8bf62ad9-2c5e-44f6-bc9b-6b7a078d6966",
+                  "name": "studentid",
+                  "type": "ClassAttribute",
+                  "owner": "f2bb0980-ba95-41ff-8406-169f0e733b8e",
+                  "bounds": {
+                    "x": -209.5,
+                    "y": -19.5,
+                    "width": 229,
+                    "height": 30
+                  },
+                  "code": "",
+                  "visibility": "public",
+                  "attributeType": "int",
+                  "implementationType": "none",
+                  "stateMachineId": "",
+                  "quantumCircuitId": "",
+                  "neuralNetworkId": "",
+                  "isOptional": true,
+                  "isDerived": false,
+                  "isId": false,
+                  "isExternalId": false
+                },
+                "6432bce1-1dc4-4b78-8635-b415c3539176": {
+                  "id": "6432bce1-1dc4-4b78-8635-b415c3539176",
+                  "name": "userType",
+                  "type": "ClassAttribute",
+                  "owner": "f2bb0980-ba95-41ff-8406-169f0e733b8e",
+                  "bounds": {
+                    "x": -209.5,
+                    "y": 10.5,
+                    "width": 229,
+                    "height": 30
+                  },
+                  "code": "",
+                  "visibility": "public",
+                  "attributeType": "Usertype",
+                  "implementationType": "none",
+                  "stateMachineId": "",
+                  "quantumCircuitId": "",
+                  "neuralNetworkId": "",
+                  "isOptional": false,
+                  "isDerived": false,
+                  "isId": false,
+                  "isExternalId": false,
+                  "defaultValue": "User"
+                },
+                "4cd14ade-64d8-4a24-b856-fddc4637ba65": {
+                  "id": "4cd14ade-64d8-4a24-b856-fddc4637ba65",
+                  "name": "+ anonimize()",
+                  "type": "ClassMethod",
+                  "owner": "f2bb0980-ba95-41ff-8406-169f0e733b8e",
+                  "bounds": {
+                    "x": -209.5,
+                    "y": 40.5,
+                    "width": 229,
+                    "height": 30
+                  },
+                  "code": "def anonimize(self):\n    print(self)\n\t\"\"\"Add your docstring here.\"\"\"\n    # Add your implementation here\n    self.username=\"\"\n",
+                  "visibility": "public",
+                  "attributeType": "str",
+                  "implementationType": "code",
+                  "stateMachineId": "",
+                  "quantumCircuitId": "",
+                  "neuralNetworkId": "",
+                  "isOptional": false,
+                  "isDerived": false,
+                  "isId": false,
+                  "isExternalId": false
+                },
+                "f24211a7-b4ba-4e6a-a3f5-a8ff424a09cb": {
+                  "id": "f24211a7-b4ba-4e6a-a3f5-a8ff424a09cb",
+                  "name": "Project",
+                  "type": "Class",
+                  "owner": null,
+                  "bounds": {
+                    "x": 170,
+                    "y": -220,
+                    "width": 260,
+                    "height": 160
+                  },
+                  "attributes": [
+                    "a38de14e-60ab-4d56-9d3e-485223b7ce9e",
+                    "8a377fb8-8080-4666-ba5f-bf9853a16ab5",
+                    "d0927d44-3691-4462-b527-9c84aa97c3e1",
+                    "f6094407-b8d7-4dd6-aed7-0f0116ba4a00"
+                  ],
+                  "methods": []
+                },
+                "a38de14e-60ab-4d56-9d3e-485223b7ce9e": {
+                  "id": "a38de14e-60ab-4d56-9d3e-485223b7ce9e",
+                  "name": "name",
+                  "type": "ClassAttribute",
+                  "owner": "f24211a7-b4ba-4e6a-a3f5-a8ff424a09cb",
+                  "bounds": {
+                    "x": 170.5,
+                    "y": -179.5,
+                    "width": 259,
+                    "height": 30
+                  },
+                  "code": "",
+                  "visibility": "public",
+                  "attributeType": "str",
+                  "implementationType": "none",
+                  "stateMachineId": "",
+                  "quantumCircuitId": "",
+                  "neuralNetworkId": "",
+                  "isOptional": false,
+                  "isDerived": false,
+                  "isId": true,
+                  "isExternalId": false
+                },
+                "8a377fb8-8080-4666-ba5f-bf9853a16ab5": {
+                  "id": "8a377fb8-8080-4666-ba5f-bf9853a16ab5",
+                  "name": "description",
+                  "type": "ClassAttribute",
+                  "owner": "f24211a7-b4ba-4e6a-a3f5-a8ff424a09cb",
+                  "bounds": {
+                    "x": 170.5,
+                    "y": -149.5,
+                    "width": 259,
+                    "height": 30
+                  },
+                  "code": "",
+                  "visibility": "public",
+                  "attributeType": "str",
+                  "implementationType": "none",
+                  "stateMachineId": "",
+                  "quantumCircuitId": "",
+                  "neuralNetworkId": "",
+                  "isOptional": true,
+                  "isDerived": false,
+                  "isId": false,
+                  "isExternalId": false
+                },
+                "d0927d44-3691-4462-b527-9c84aa97c3e1": {
+                  "id": "d0927d44-3691-4462-b527-9c84aa97c3e1",
+                  "name": "status",
+                  "type": "ClassAttribute",
+                  "owner": "f24211a7-b4ba-4e6a-a3f5-a8ff424a09cb",
+                  "bounds": {
+                    "x": 170.5,
+                    "y": -119.5,
+                    "width": 259,
+                    "height": 30
+                  },
+                  "code": "",
+                  "visibility": "public",
+                  "attributeType": "ProjectStatus",
+                  "implementationType": "none",
+                  "stateMachineId": "",
+                  "quantumCircuitId": "",
+                  "neuralNetworkId": "",
+                  "isOptional": false,
+                  "isDerived": false,
+                  "isId": false,
+                  "isExternalId": false,
+                  "defaultValue": "proposed"
+                },
+                "f6094407-b8d7-4dd6-aed7-0f0116ba4a00": {
+                  "id": "f6094407-b8d7-4dd6-aed7-0f0116ba4a00",
+                  "name": "type",
+                  "type": "ClassAttribute",
+                  "owner": "f24211a7-b4ba-4e6a-a3f5-a8ff424a09cb",
+                  "bounds": {
+                    "x": 170.5,
+                    "y": -89.5,
+                    "width": 259,
+                    "height": 30
+                  },
+                  "code": "",
+                  "visibility": "public",
+                  "attributeType": "ProjectType",
+                  "implementationType": "none",
+                  "stateMachineId": "",
+                  "quantumCircuitId": "",
+                  "neuralNetworkId": "",
+                  "isOptional": false,
+                  "isDerived": false,
+                  "isId": false,
+                  "isExternalId": false
+                },
+                "d7cc47fd-6ac4-49ea-aba5-e7e8b103cd3e": {
+                  "id": "d7cc47fd-6ac4-49ea-aba5-e7e8b103cd3e",
+                  "name": "Comment",
+                  "type": "Class",
+                  "owner": null,
+                  "bounds": {
+                    "x": -180,
+                    "y": -450,
+                    "width": 160,
+                    "height": 100
+                  },
+                  "attributes": [
+                    "268c6a3c-a3d0-4c9a-b906-07f4c8f19f01",
+                    "4c68201a-0714-42ee-b568-811cad1df966"
+                  ],
+                  "methods": []
+                },
+                "268c6a3c-a3d0-4c9a-b906-07f4c8f19f01": {
+                  "id": "268c6a3c-a3d0-4c9a-b906-07f4c8f19f01",
+                  "name": "content",
+                  "type": "ClassAttribute",
+                  "owner": "d7cc47fd-6ac4-49ea-aba5-e7e8b103cd3e",
+                  "bounds": {
+                    "x": -179.5,
+                    "y": -409.5,
+                    "width": 159,
+                    "height": 30
+                  },
+                  "code": "",
+                  "visibility": "public",
+                  "attributeType": "str",
+                  "implementationType": "none",
+                  "stateMachineId": "",
+                  "quantumCircuitId": "",
+                  "neuralNetworkId": "",
+                  "isOptional": false,
+                  "isDerived": false,
+                  "isId": false,
+                  "isExternalId": false
+                },
+                "4c68201a-0714-42ee-b568-811cad1df966": {
+                  "id": "4c68201a-0714-42ee-b568-811cad1df966",
+                  "name": "ispublic",
+                  "type": "ClassAttribute",
+                  "owner": "d7cc47fd-6ac4-49ea-aba5-e7e8b103cd3e",
+                  "bounds": {
+                    "x": -179.5,
+                    "y": -379.5,
+                    "width": 159,
+                    "height": 30
+                  },
+                  "code": "",
+                  "visibility": "public",
+                  "attributeType": "bool",
+                  "implementationType": "none",
+                  "stateMachineId": "",
+                  "quantumCircuitId": "",
+                  "neuralNetworkId": "",
+                  "isOptional": false,
+                  "isDerived": false,
+                  "isId": false,
+                  "isExternalId": false
+                },
+                "f53c61cc-ac73-4600-a539-50c1269ee0eb": {
+                  "id": "f53c61cc-ac73-4600-a539-50c1269ee0eb",
+                  "name": "ProjectStatus",
+                  "type": "Enumeration",
+                  "owner": null,
+                  "bounds": {
+                    "x": 50,
+                    "y": 200,
+                    "width": 160,
+                    "height": 170
+                  },
+                  "attributes": [
+                    "e163d86d-3581-49c6-a80a-694921d27f99",
+                    "b0e9d654-a0b3-4ca8-a6fb-1f56b96f5920",
+                    "dbe3f20a-626d-41f9-b052-6c02805c60e8",
+                    "110108a2-7264-419c-96b1-8dfa07d77840"
+                  ],
+                  "methods": []
+                },
+                "e163d86d-3581-49c6-a80a-694921d27f99": {
+                  "id": "e163d86d-3581-49c6-a80a-694921d27f99",
+                  "name": "proposed",
+                  "type": "ClassAttribute",
+                  "owner": "f53c61cc-ac73-4600-a539-50c1269ee0eb",
+                  "bounds": {
+                    "x": 50.5,
+                    "y": 250.5,
+                    "width": 159,
+                    "height": 30
+                  },
+                  "code": "",
+                  "visibility": "public",
+                  "attributeType": "str",
+                  "implementationType": "none",
+                  "stateMachineId": "",
+                  "quantumCircuitId": "",
+                  "neuralNetworkId": "",
+                  "isOptional": false,
+                  "isDerived": false,
+                  "isId": false,
+                  "isExternalId": false
+                },
+                "b0e9d654-a0b3-4ca8-a6fb-1f56b96f5920": {
+                  "id": "b0e9d654-a0b3-4ca8-a6fb-1f56b96f5920",
+                  "name": "registered",
+                  "type": "ClassAttribute",
+                  "owner": "f53c61cc-ac73-4600-a539-50c1269ee0eb",
+                  "bounds": {
+                    "x": 50.5,
+                    "y": 280.5,
+                    "width": 159,
+                    "height": 30
+                  },
+                  "code": "",
+                  "visibility": "public",
+                  "attributeType": "str",
+                  "implementationType": "none",
+                  "stateMachineId": "",
+                  "quantumCircuitId": "",
+                  "neuralNetworkId": "",
+                  "isOptional": false,
+                  "isDerived": false,
+                  "isId": false,
+                  "isExternalId": false
+                },
+                "dbe3f20a-626d-41f9-b052-6c02805c60e8": {
+                  "id": "dbe3f20a-626d-41f9-b052-6c02805c60e8",
+                  "name": "evaluated",
+                  "type": "ClassAttribute",
+                  "owner": "f53c61cc-ac73-4600-a539-50c1269ee0eb",
+                  "bounds": {
+                    "x": 50.5,
+                    "y": 310.5,
+                    "width": 159,
+                    "height": 30
+                  },
+                  "code": "",
+                  "visibility": "public",
+                  "attributeType": "str",
+                  "implementationType": "none",
+                  "stateMachineId": "",
+                  "quantumCircuitId": "",
+                  "neuralNetworkId": "",
+                  "isOptional": false,
+                  "isDerived": false,
+                  "isId": false,
+                  "isExternalId": false
+                },
+                "110108a2-7264-419c-96b1-8dfa07d77840": {
+                  "id": "110108a2-7264-419c-96b1-8dfa07d77840",
+                  "name": "completed",
+                  "type": "ClassAttribute",
+                  "owner": "f53c61cc-ac73-4600-a539-50c1269ee0eb",
+                  "bounds": {
+                    "x": 50.5,
+                    "y": 340.5,
+                    "width": 159,
+                    "height": 30
+                  },
+                  "code": "",
+                  "visibility": "public",
+                  "attributeType": "str",
+                  "implementationType": "none",
+                  "stateMachineId": "",
+                  "quantumCircuitId": "",
+                  "neuralNetworkId": "",
+                  "isOptional": false,
+                  "isDerived": false,
+                  "isId": false,
+                  "isExternalId": false
+                },
+                "c8b7c6e7-9042-4514-8fef-9ef8b3b6957f": {
+                  "id": "c8b7c6e7-9042-4514-8fef-9ef8b3b6957f",
+                  "name": "ProjectType",
+                  "type": "Enumeration",
+                  "owner": null,
+                  "bounds": {
+                    "x": -210,
+                    "y": 200,
+                    "width": 210,
+                    "height": 230
+                  },
+                  "attributes": [
+                    "1ebc09bb-67b8-4796-980d-8b97ac452bc6",
+                    "9ac3c569-9206-4054-9060-1ae8df6ea03a",
+                    "8a7ec108-8c18-4278-a796-da80cfee2e72",
+                    "82763298-18ca-4211-b69f-b60be720f85b",
+                    "e5ba1809-849a-45b6-a6a4-5fcc45d51d9b",
+                    "fe66ef76-d5fe-489f-8f71-2cb27bb975fa"
+                  ],
+                  "methods": []
+                },
+                "1ebc09bb-67b8-4796-980d-8b97ac452bc6": {
+                  "id": "1ebc09bb-67b8-4796-980d-8b97ac452bc6",
+                  "name": "BachelorsThesis",
+                  "type": "ClassAttribute",
+                  "owner": "c8b7c6e7-9042-4514-8fef-9ef8b3b6957f",
+                  "bounds": {
+                    "x": -209.5,
+                    "y": 250.5,
+                    "width": 209,
+                    "height": 30
+                  },
+                  "code": "",
+                  "visibility": "public",
+                  "attributeType": "str",
+                  "implementationType": "none",
+                  "stateMachineId": "",
+                  "quantumCircuitId": "",
+                  "neuralNetworkId": "",
+                  "isOptional": false,
+                  "isDerived": false,
+                  "isId": false,
+                  "isExternalId": false
+                },
+                "9ac3c569-9206-4054-9060-1ae8df6ea03a": {
+                  "id": "9ac3c569-9206-4054-9060-1ae8df6ea03a",
+                  "name": "MastersThesis",
+                  "type": "ClassAttribute",
+                  "owner": "c8b7c6e7-9042-4514-8fef-9ef8b3b6957f",
+                  "bounds": {
+                    "x": -209.5,
+                    "y": 280.5,
+                    "width": 209,
+                    "height": 30
+                  },
+                  "code": "",
+                  "visibility": "public",
+                  "attributeType": "str",
+                  "implementationType": "none",
+                  "stateMachineId": "",
+                  "quantumCircuitId": "",
+                  "neuralNetworkId": "",
+                  "isOptional": false,
+                  "isDerived": false,
+                  "isId": false,
+                  "isExternalId": false
+                },
+                "8a7ec108-8c18-4278-a796-da80cfee2e72": {
+                  "id": "8a7ec108-8c18-4278-a796-da80cfee2e72",
+                  "name": "AdvancedInternship",
+                  "type": "ClassAttribute",
+                  "owner": "c8b7c6e7-9042-4514-8fef-9ef8b3b6957f",
+                  "bounds": {
+                    "x": -209.5,
+                    "y": 310.5,
+                    "width": 209,
+                    "height": 30
+                  },
+                  "code": "",
+                  "visibility": "public",
+                  "attributeType": "str",
+                  "implementationType": "none",
+                  "stateMachineId": "",
+                  "quantumCircuitId": "",
+                  "neuralNetworkId": "",
+                  "isOptional": false,
+                  "isDerived": false,
+                  "isId": false,
+                  "isExternalId": false
+                },
+                "82763298-18ca-4211-b69f-b60be720f85b": {
+                  "id": "82763298-18ca-4211-b69f-b60be720f85b",
+                  "name": "ProjectWork",
+                  "type": "ClassAttribute",
+                  "owner": "c8b7c6e7-9042-4514-8fef-9ef8b3b6957f",
+                  "bounds": {
+                    "x": -209.5,
+                    "y": 340.5,
+                    "width": 209,
+                    "height": 30
+                  },
+                  "code": "",
+                  "visibility": "public",
+                  "attributeType": "str",
+                  "implementationType": "none",
+                  "stateMachineId": "",
+                  "quantumCircuitId": "",
+                  "neuralNetworkId": "",
+                  "isOptional": false,
+                  "isDerived": false,
+                  "isId": false,
+                  "isExternalId": false
+                },
+                "e5ba1809-849a-45b6-a6a4-5fcc45d51d9b": {
+                  "id": "e5ba1809-849a-45b6-a6a4-5fcc45d51d9b",
+                  "name": "SeminarPaper",
+                  "type": "ClassAttribute",
+                  "owner": "c8b7c6e7-9042-4514-8fef-9ef8b3b6957f",
+                  "bounds": {
+                    "x": -209.5,
+                    "y": 370.5,
+                    "width": 209,
+                    "height": 30
+                  },
+                  "code": "",
+                  "visibility": "public",
+                  "attributeType": "str",
+                  "implementationType": "none",
+                  "stateMachineId": "",
+                  "quantumCircuitId": "",
+                  "neuralNetworkId": "",
+                  "isOptional": false,
+                  "isDerived": false,
+                  "isId": false,
+                  "isExternalId": false
+                },
+                "fe66ef76-d5fe-489f-8f71-2cb27bb975fa": {
+                  "id": "fe66ef76-d5fe-489f-8f71-2cb27bb975fa",
+                  "name": "IndependentScientificWork",
+                  "type": "ClassAttribute",
+                  "owner": "c8b7c6e7-9042-4514-8fef-9ef8b3b6957f",
+                  "bounds": {
+                    "x": -209.5,
+                    "y": 400.5,
+                    "width": 209,
+                    "height": 30
+                  },
+                  "code": "",
+                  "visibility": "public",
+                  "attributeType": "str",
+                  "implementationType": "none",
+                  "stateMachineId": "",
+                  "quantumCircuitId": "",
+                  "neuralNetworkId": "",
+                  "isOptional": false,
+                  "isDerived": false,
+                  "isId": false,
+                  "isExternalId": false
+                },
+                "80f5e63d-48b9-4ca1-af1a-5ffe4034ce6e": {
+                  "id": "80f5e63d-48b9-4ca1-af1a-5ffe4034ce6e",
+                  "name": "Usertype",
+                  "type": "Enumeration",
+                  "owner": null,
+                  "bounds": {
+                    "x": 260,
+                    "y": 200,
+                    "width": 160,
+                    "height": 110
+                  },
+                  "attributes": [
+                    "38164c57-dfba-4577-a703-854fe52743b8",
+                    "76463c57-4dc8-4158-8bdb-d71605bca8aa"
+                  ],
+                  "methods": []
+                },
+                "38164c57-dfba-4577-a703-854fe52743b8": {
+                  "id": "38164c57-dfba-4577-a703-854fe52743b8",
+                  "name": "User",
+                  "type": "ClassAttribute",
+                  "owner": "80f5e63d-48b9-4ca1-af1a-5ffe4034ce6e",
+                  "bounds": {
+                    "x": 260.5,
+                    "y": 250.5,
+                    "width": 159,
+                    "height": 30
+                  },
+                  "code": "",
+                  "visibility": "public",
+                  "attributeType": "str",
+                  "implementationType": "none",
+                  "stateMachineId": "",
+                  "quantumCircuitId": "",
+                  "neuralNetworkId": "",
+                  "isOptional": false,
+                  "isDerived": false,
+                  "isId": false,
+                  "isExternalId": false
+                },
+                "76463c57-4dc8-4158-8bdb-d71605bca8aa": {
+                  "id": "76463c57-4dc8-4158-8bdb-d71605bca8aa",
+                  "name": "Admin",
+                  "type": "ClassAttribute",
+                  "owner": "80f5e63d-48b9-4ca1-af1a-5ffe4034ce6e",
+                  "bounds": {
+                    "x": 260.5,
+                    "y": 280.5,
+                    "width": 159,
+                    "height": 30
+                  },
+                  "code": "",
+                  "visibility": "public",
+                  "attributeType": "str",
+                  "implementationType": "none",
+                  "stateMachineId": "",
+                  "quantumCircuitId": "",
+                  "neuralNetworkId": "",
+                  "isOptional": false,
+                  "isDerived": false,
+                  "isId": false,
+                  "isExternalId": false
+                },
+                "8452413b-7096-4494-b7eb-fcbca81a5232": {
+                  "id": "8452413b-7096-4494-b7eb-fcbca81a5232",
+                  "name": "",
+                  "type": "ClassOCLConstraint",
+                  "owner": null,
+                  "bounds": {
+                    "x": -430,
+                    "y": -310,
+                    "width": 160,
+                    "height": 100
+                  },
+                  "description": "that can't be an email",
+                  "constraint": "context User inv: self.email.isMatch(\"[^@]+@[^@]+\")"
+                }
+              },
+              "relationships": {
+                "d3aff414-50ae-47c4-8ba0-f48a9b1b6f95": {
+                  "id": "d3aff414-50ae-47c4-8ba0-f48a9b1b6f95",
+                  "name": "developers",
+                  "type": "ClassBidirectional",
+                  "owner": null,
+                  "bounds": {
+                    "x": 20,
+                    "y": -130,
+                    "width": 150,
+                    "height": 53
+                  },
+                  "path": [
+                    {
+                      "x": 0,
+                      "y": 10
+                    },
+                    {
+                      "x": 150,
+                      "y": 10
+                    }
+                  ],
+                  "source": {
+                    "direction": "Downright",
+                    "element": "f2bb0980-ba95-41ff-8406-169f0e733b8e",
+                    "multiplicity": "*",
+                    "role": "developer",
+                    "navigable": true
+                  },
+                  "target": {
+                    "direction": "Downleft",
+                    "element": "f24211a7-b4ba-4e6a-a3f5-a8ff424a09cb",
+                    "multiplicity": "*",
+                    "role": "",
+                    "navigable": true
+                  },
+                  "isManuallyLayouted": false
+                },
+                "de68535f-4b8d-40a8-a0f8-43cb3c802584": {
+                  "id": "de68535f-4b8d-40a8-a0f8-43cb3c802584",
+                  "name": "managers",
+                  "type": "ClassBidirectional",
+                  "owner": null,
+                  "bounds": {
+                    "x": 20,
+                    "y": -60,
+                    "width": 226.2166666984558,
+                    "height": 110.5
+                  },
+                  "path": [
+                    {
+                      "x": 215,
+                      "y": 0
+                    },
+                    {
+                      "x": 215,
+                      "y": 67.5
+                    },
+                    {
+                      "x": 0,
+                      "y": 67.5
+                    }
+                  ],
+                  "source": {
+                    "direction": "Bottomleft",
+                    "element": "f24211a7-b4ba-4e6a-a3f5-a8ff424a09cb",
+                    "multiplicity": "*",
+                    "role": "",
+                    "navigable": true
+                  },
+                  "target": {
+                    "direction": "Downright",
+                    "element": "f2bb0980-ba95-41ff-8406-169f0e733b8e",
+                    "multiplicity": "1..*",
+                    "role": "manager",
+                    "navigable": true
+                  },
+                  "isManuallyLayouted": false
+                },
+                "35242b21-2849-4a2d-b1cb-08c24a1381c2": {
+                  "id": "35242b21-2849-4a2d-b1cb-08c24a1381c2",
+                  "name": "",
+                  "type": "ClassBidirectional",
+                  "owner": null,
+                  "bounds": {
+                    "x": -105,
+                    "y": -350,
+                    "width": 18.899999618530273,
+                    "height": 184
+                  },
+                  "path": [
+                    {
+                      "x": 5,
+                      "y": 0
+                    },
+                    {
+                      "x": 5,
+                      "y": 170
+                    }
+                  ],
+                  "source": {
+                    "direction": "Down",
+                    "element": "d7cc47fd-6ac4-49ea-aba5-e7e8b103cd3e",
+                    "multiplicity": "*",
+                    "role": "",
+                    "navigable": true
+                  },
+                  "target": {
+                    "direction": "Up",
+                    "element": "f2bb0980-ba95-41ff-8406-169f0e733b8e",
+                    "multiplicity": "1",
+                    "role": "",
+                    "navigable": true
+                  },
+                  "isManuallyLayouted": false
+                },
+                "23a4fd52-52d0-4759-a4e4-8e4e2878d543": {
+                  "id": "23a4fd52-52d0-4759-a4e4-8e4e2878d543",
+                  "name": "",
+                  "type": "ClassBidirectional",
+                  "owner": null,
+                  "bounds": {
+                    "x": -20,
+                    "y": -385,
+                    "width": 268.8999996185303,
+                    "height": 179
+                  },
+                  "path": [
+                    {
+                      "x": 0,
+                      "y": 10
+                    },
+                    {
+                      "x": 255,
+                      "y": 10
+                    },
+                    {
+                      "x": 255,
+                      "y": 165
+                    }
+                  ],
+                  "source": {
+                    "direction": "Downright",
+                    "element": "d7cc47fd-6ac4-49ea-aba5-e7e8b103cd3e",
+                    "multiplicity": "*",
+                    "role": "",
+                    "navigable": true
+                  },
+                  "target": {
+                    "direction": "Topleft",
+                    "element": "f24211a7-b4ba-4e6a-a3f5-a8ff424a09cb",
+                    "multiplicity": "1",
+                    "role": "",
+                    "navigable": true
+                  },
+                  "isManuallyLayouted": false
+                },
+                "41657c95-95a1-42e9-8b96-251862deac6e": {
+                  "id": "41657c95-95a1-42e9-8b96-251862deac6e",
+                  "name": "",
+                  "type": "ClassOCLLink",
+                  "owner": null,
+                  "bounds": {
+                    "x": -355,
+                    "y": -210,
+                    "width": 145,
+                    "height": 113.5
+                  },
+                  "path": [
+                    {
+                      "x": 5,
+                      "y": 0
+                    },
+                    {
+                      "x": 5,
+                      "y": 92.5
+                    },
+                    {
+                      "x": 145,
+                      "y": 92.5
+                    }
+                  ],
+                  "source": {
+                    "direction": "Down",
+                    "element": "8452413b-7096-4494-b7eb-fcbca81a5232",
+                    "multiplicity": "",
+                    "role": "",
+                    "navigable": true
+                  },
+                  "target": {
+                    "direction": "Upleft",
+                    "element": "f2bb0980-ba95-41ff-8406-169f0e733b8e",
+                    "multiplicity": "",
+                    "role": "",
+                    "navigable": true
+                  },
+                  "isManuallyLayouted": false
+                }
+              },
+              "assessments": {}
+            }
+          },
+          "lastUpdate": "2026-12-04T11:22:42.334Z"
+        }
+      ],
+      "ComponentDiagram": [
+        {
+          "id": "ca1337b3-4f86-440f-b2c4-359d529dba98",
+          "title": "Component Diagram",
+          "model": {
+            "version": "3.0.0",
+            "type": "ComponentDiagram",
+            "size": {
+              "width": 800,
+              "height": 640
+            },
+            "interactive": {
+              "elements": {},
+              "relationships": {}
+            },
+            "elements": {
+              "c8134765-b3bf-45b6-bda3-03f1ddf60bd7": {
+                "id": "c8134765-b3bf-45b6-bda3-03f1ddf60bd7",
+                "name": "Component",
+                "type": "Component",
+                "owner": null,
+                "bounds": {
+                  "x": -380,
+                  "y": -300,
+                  "width": 160,
+                  "height": 100
+                },
+                "stereotype": "local",
+                "displayStereotype": true,
+                "realizes": [],
+                "processModelRefs": []
+              },
+              "c7daf866-ea5b-444e-80d4-9adefc6f1ce3": {
+                "id": "c7daf866-ea5b-444e-80d4-9adefc6f1ce3",
+                "name": "Component",
+                "type": "Component",
+                "owner": null,
+                "bounds": {
+                  "x": -80,
+                  "y": -290,
+                  "width": 160,
+                  "height": 100
+                },
+                "stereotype": "db",
+                "displayStereotype": true,
+                "realizes": [
+                  "f24211a7-b4ba-4e6a-a3f5-a8ff424a09cb"
+                ],
+                "processModelRefs": []
+              }
+            },
+            "relationships": {},
+            "assessments": {}
+          },
+          "lastUpdate": "2026-12-04T11:12:07.678Z"
         }
       ]
     },
@@ -2891,10 +5394,6 @@
       "preferredInterface": "model"
     },
     "attribution": {
-      "10d133bf-7ed0-4cc2-8b39-ee1f4bcb8504": {
-        "addedBy": "anton-256",
-        "addedAt": "2026-12-02T13:53:59Z"
-      },
       "110108a2-7264-419c-96b1-8dfa07d77840": {
         "addedBy": "anton-256",
         "addedAt": "2026-12-02T13:53:59Z"
@@ -2919,13 +5418,33 @@
         "addedBy": "anton-256",
         "addedAt": "2026-12-02T13:53:59Z"
       },
+      "38164c57-dfba-4577-a703-854fe52743b8": {
+        "addedBy": "anton-256",
+        "addedAt": "2026-12-07T14:30:16Z"
+      },
+      "41657c95-95a1-42e9-8b96-251862deac6e": {
+        "addedBy": "anton-256",
+        "addedAt": "2026-12-07T14:30:16Z"
+      },
       "4c68201a-0714-42ee-b568-811cad1df966": {
         "addedBy": "anton-256",
         "addedAt": "2026-12-02T13:53:59Z"
       },
-      "55463e4f-2160-454f-9af6-962e64b607a3": {
+      "4cd14ade-64d8-4a24-b856-fddc4637ba65": {
         "addedBy": "anton-256",
-        "addedAt": "2026-12-02T13:53:59Z"
+        "addedAt": "2026-12-07T14:30:16Z"
+      },
+      "6432bce1-1dc4-4b78-8635-b415c3539176": {
+        "addedBy": "anton-256",
+        "addedAt": "2026-12-07T14:30:16Z"
+      },
+      "76463c57-4dc8-4158-8bdb-d71605bca8aa": {
+        "addedBy": "anton-256",
+        "addedAt": "2026-12-07T14:30:16Z"
+      },
+      "80f5e63d-48b9-4ca1-af1a-5ffe4034ce6e": {
+        "addedBy": "anton-256",
+        "addedAt": "2026-12-07T14:30:16Z"
       },
       "82763298-18ca-4211-b69f-b60be720f85b": {
         "addedBy": "anton-256",
@@ -3011,13 +5530,17 @@
         "addedBy": "anton-256",
         "addedAt": "2026-12-02T13:53:59Z"
       },
+      "f6094407-b8d7-4dd6-aed7-0f0116ba4a00": {
+        "addedBy": "anton-256",
+        "addedAt": "2026-12-07T14:30:16Z"
+      },
       "fe66ef76-d5fe-489f-8f71-2cb27bb975fa": {
         "addedBy": "anton-256",
         "addedAt": "2026-12-02T13:53:59Z"
       }
     }
   },
-  "exportedAt": "2026-12-02T19:07:04.731Z",
+  "exportedAt": "2026-12-07T14:30:15.683Z",
   "version": "2.0.0",
   "editorVersion": "8.9.4"
 }
